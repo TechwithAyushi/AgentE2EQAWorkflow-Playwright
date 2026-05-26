@@ -1,0 +1,148 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: launch-and-search.spec.js >> Launch BestBuy and search the tile
+- Location: tests\launch-and-search.spec.js:6:1
+
+# Error details
+
+```
+Error: expect(received).toBeTruthy()
+
+Received: false
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic:
+      - link "Skip to main content" [ref=e4]:
+        - /url: "#"
+      - link "Skip to footer" [ref=e5]:
+        - /url: "#"
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - navigation "Order status, Blog, Best Buy Business, and Français" [ref=e11]:
+            - list [ref=e12]:
+              - listitem [ref=e13]:
+                - link "Order Status" [ref=e14]:
+                  - /url: /order/en-ca
+              - listitem [ref=e15]:
+                - link "Blog" [ref=e16]:
+                  - /url: https://blog.bestbuy.ca
+              - listitem [ref=e17]:
+                - link "Best Buy Business" [ref=e18]:
+                  - /url: /en-ca/about/best-buy-business/bltfad9143fefc09dc6
+              - listitem [ref=e19]:
+                - link "Français" [ref=e20]:
+                  - /url: /fr-ca/chercher
+          - generic [ref=e21]:
+            - link "Best Buy Canada home page" [ref=e22]:
+              - /url: /en-ca
+              - img [ref=e23]
+            - search [ref=e50]:
+              - searchbox "Begin typing to search Best Buy. Navigate downward to explore suggestions." [ref=e51]: airpods
+              - generic:
+                - button "Cancel" [ref=e52] [cursor=pointer]:
+                  - img [ref=e53]
+                - button "Search" [ref=e55] [cursor=pointer]:
+                  - img [ref=e56]
+            - navigation "Stores, Favourites, My Best Buy Account, and Cart" [ref=e58]:
+              - list [ref=e59]:
+                - listitem [ref=e60]:
+                  - link "Stores" [ref=e61]:
+                    - /url: https://stores.bestbuy.ca/en-ca/search
+                    - img [ref=e62]
+                    - generic [ref=e64]: Stores
+                - listitem [ref=e65]:
+                  - link "Favourites" [ref=e67] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e69]
+                    - generic [ref=e71]: Favourites
+                - listitem [ref=e72]:
+                  - link "My Best Buy Account" [ref=e75] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e76]
+                    - generic [ref=e80]: My Best Buy Account
+                - listitem [ref=e81]:
+                  - generic "Cart" [ref=e84] [cursor=pointer]:
+                    - img [ref=e85]
+                    - generic [ref=e87]: Cart
+        - navigation "Main" [ref=e92]:
+          - list [ref=e94]:
+            - listitem [ref=e95]:
+              - button "Shop" [ref=e96] [cursor=pointer]:
+                - generic [ref=e97]: Shop
+                - img [ref=e98]
+            - listitem [ref=e101]:
+              - button "Early Summer Sale" [ref=e102] [cursor=pointer]:
+                - generic [ref=e103]: Early Summer Sale
+                - img [ref=e104]
+            - listitem [ref=e107]:
+              - button "Deals" [ref=e108] [cursor=pointer]:
+                - generic [ref=e109]: Deals
+                - img [ref=e110]
+            - listitem [ref=e113]:
+              - button "Phones & Plans" [ref=e114] [cursor=pointer]:
+                - generic [ref=e115]: Phones & Plans
+                - img [ref=e116]
+            - listitem [ref=e119]:
+              - button "Outlet" [ref=e120] [cursor=pointer]:
+                - generic [ref=e121]: Outlet
+                - img [ref=e122]
+            - listitem [ref=e125]:
+              - button "Services" [ref=e126] [cursor=pointer]:
+                - generic [ref=e127]: Services
+                - img [ref=e128]
+    - main [ref=e134]:
+      - generic [ref=e135]:
+        - generic [ref=e136]:
+          - generic [ref=e137]:
+            - navigation "Breadcrumbs" [ref=e138]:
+              - list [ref=e139]:
+                - listitem [ref=e140]:
+                  - link "Home" [ref=e141]:
+                    - /url: /en-ca
+                  - img [ref=e142]
+                - listitem [ref=e144]:
+                  - generic: Search for "airpods"
+            - 'heading "Results for: airpods" [level=1] [ref=e146]'
+            - link "Skip to results" [ref=e147] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e149]:
+            - region "Applied filters"
+        - separator [ref=e241]
+  - iframe
+  - button "Edit" [ref=e244] [cursor=pointer]:
+    - generic [ref=e245]:
+      - img [ref=e246]
+      - text: Edit
+```
+
+# Test source
+
+```ts
+  1  | // @ts-check
+  2  | import { test, expect } from '@playwright/test';
+  3  | import HomePage from '../pages/homePage.js';
+  4  | import { searchAndSelectAirpods } from './search.js';
+  5  | 
+  6  | test('Launch BestBuy and search the tile', async ({ page }) => {
+  7  |   const home = new HomePage(page);
+  8  |   await home.goto();
+  9  |   await home.acceptCookiesIfPresent();
+  10 |   const ok = await searchAndSelectAirpods(page, 'airpods');
+> 11 |   await expect(ok).toBeTruthy();
+     |                    ^ Error: expect(received).toBeTruthy()
+  12 |   await expect(page).toHaveTitle(/Best Buy|AirPods/);
+  13 | });
+  14 | 
+```

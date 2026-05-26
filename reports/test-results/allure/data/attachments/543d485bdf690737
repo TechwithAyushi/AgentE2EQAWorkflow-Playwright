@@ -1,0 +1,1379 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: launch-and-search.spec.js >> Launch BestBuy and search the tile
+- Location: tests\launch-and-search.spec.js:6:1
+
+# Error details
+
+```
+Test timeout of 30000ms exceeded.
+```
+
+```
+Error: locator.click: Target page, context or browser has been closed
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic:
+      - region "Best Buy App":
+        - list
+    - generic:
+      - link "Skip to main content" [ref=e4] [cursor=pointer]:
+        - /url: "#"
+      - link "Skip to footer" [ref=e5] [cursor=pointer]:
+        - /url: "#"
+    - generic [ref=e7]:
+      - iframe [ref=e10]:
+        - link "Sponsored Ad. All LG C5 OLED TVs on sale. Shop Now." [ref=f15e3] [cursor=pointer]:
+          - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjsu_Szu7s_TLAq0JrUBbtTAx8fpXaU_xjNDFNP6Kfoo_ZqOQpZVtC4ZmdUwjWkyVzFlvW99jsyBVE3SEbiumOXONF0dRVtMzcnVm0oHhSVuFq5r5ts2m6JIKjw5nr8n7-82B-XNrk_GxYDRvnpO-io7VEoSHSyiP726BsajKKLiIp2J0qMajrGnlYHHZEE84I4C8yAGKmbgB954IxegAdgU-BEOPAjTnUIcuusYZnrWUFxdHQ4xdNQMue6NYmY10wFhyYas78F1HsYoyeeilrXgbhEqQXIkpdBO5WhWymnriE1n2W-OrpK6RRn4oKmWnoJoi2QKjuat6klIttKmw5XQVAuQCgUWptX-S3iUpFfHFUC_6Z4YKxn2Zdy4bhoAsNN0FgnKc4BbtWl4EfdV4xVHAOvuA1V9MK55GoDl8if5J9vqDkksiAroWPvMO--AhMDKAAEw&sai=AMfl-YRsGfNQgX-zjWZcHFwwFfcruJfOe1a3TtvxwH_XuFQ5qmAc2mPnHE74k3vvAD7IsEC19fOhq24w-fVGTFaZMIyMzaB78HxQ76i6kXE6J2T9e4PQxQeEsuWDvzznAGTce3LP-RfhZXKkFKVZUMt7fY-b3LdLzUHjiXOUp09TYrtK0ljEwD7WhL9e3_siXefS9n80VF0vMjfoNoq-VG1fxxfQEsfimqL9TecR31rEetme4gY18V2RWoAzOs0FQuIDN_1c7LkITeyeuw-TkOfWadPOxxF8IKYjYTBlxeW16lM2hcwQlOaHKLlHvJKuyPX1sIGzy_ICEA0S_A3VlMHYfCZ4sjUjR_4oVV2Uuw0SbWgqJuXDAC4LbNpZtI35e5La0eXmY5Y25nLmF6lw3zmb0H5b&sig=Cg0ArKJSzNgTz-V_qjVZEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https%3A%2F%2Fwww.bestbuy.ca%2Fen-ca%2Fcollection%2Flg-c5-oled-tvs-on-sale%2Fbltb3b86801196d1cf1%3Fmnp%3D4361170975_26-05-15_dsmdf_ht_tv_lg
+          - img "Sponsored Ad. All LG C5 OLED TVs on sale. Shop Now." [ref=f15e4]
+      - generic [ref=e11]: Sponsored
+    - generic [ref=e12]:
+      - banner [ref=e13]:
+        - generic [ref=e15]:
+          - generic [ref=e16]:
+            - navigation "Order status, Blog, Best Buy Business, and Français" [ref=e18]:
+              - list [ref=e19]:
+                - listitem [ref=e20]:
+                  - link "Order Status" [ref=e21] [cursor=pointer]:
+                    - /url: /order/en-ca
+                - listitem [ref=e22]:
+                  - link "Blog" [ref=e23] [cursor=pointer]:
+                    - /url: https://blog.bestbuy.ca
+                - listitem [ref=e24]:
+                  - link "Best Buy Business" [ref=e25] [cursor=pointer]:
+                    - /url: /en-ca/about/best-buy-business/bltfad9143fefc09dc6
+                - listitem [ref=e26]:
+                  - link "Français" [ref=e27] [cursor=pointer]:
+                    - /url: /fr-ca
+            - generic [ref=e28]:
+              - link "Best Buy Canada home page" [ref=e29] [cursor=pointer]:
+                - /url: /en-ca
+                - img [ref=e30]
+              - search [ref=e57]:
+                - searchbox "Begin typing to search Best Buy. Navigate downward to explore suggestions." [ref=e58]
+                - button "Search" [ref=e59] [cursor=pointer]:
+                  - img [ref=e60]
+              - navigation "Stores, Favourites, My Best Buy Account, and Cart" [ref=e62]:
+                - list [ref=e63]:
+                  - listitem [ref=e64]:
+                    - link "Stores" [ref=e65] [cursor=pointer]:
+                      - /url: https://stores.bestbuy.ca/en-ca/search
+                      - img [ref=e66]
+                      - generic [ref=e68]: Stores
+                  - listitem [ref=e69]:
+                    - link "Favourites" [ref=e71] [cursor=pointer]:
+                      - /url: "#"
+                      - img [ref=e73]
+                      - generic [ref=e75]: Favourites
+                  - listitem [ref=e76]:
+                    - link "My Best Buy Account" [ref=e79] [cursor=pointer]:
+                      - /url: "#"
+                      - img [ref=e80]
+                      - generic [ref=e84]: My Best Buy Account
+                  - listitem [ref=e85]:
+                    - generic "Cart" [ref=e88] [cursor=pointer]:
+                      - img [ref=e89]
+                      - generic [ref=e91]: Cart
+          - navigation "Main" [ref=e96]:
+            - list [ref=e98]:
+              - listitem [ref=e99]:
+                - button "Shop" [ref=e100] [cursor=pointer]:
+                  - generic [ref=e101]: Shop
+                  - img [ref=e102]
+              - listitem [ref=e105]:
+                - button "Early Summer Sale" [ref=e106] [cursor=pointer]:
+                  - generic [ref=e107]: Early Summer Sale
+                  - img [ref=e108]
+              - listitem [ref=e111]:
+                - button "Deals" [ref=e112] [cursor=pointer]:
+                  - generic [ref=e113]: Deals
+                  - img [ref=e114]
+              - listitem [ref=e117]:
+                - button "Phones & Plans" [ref=e118] [cursor=pointer]:
+                  - generic [ref=e119]: Phones & Plans
+                  - img [ref=e120]
+              - listitem [ref=e123]:
+                - button "Outlet" [ref=e124] [cursor=pointer]:
+                  - generic [ref=e125]: Outlet
+                  - img [ref=e126]
+              - listitem [ref=e129]:
+                - button "Services" [ref=e130] [cursor=pointer]:
+                  - generic [ref=e131]: Services
+                  - img [ref=e132]
+      - main [ref=e137]:
+        - generic [ref=e138]:
+          - iframe [ref=e145]:
+            - link "Sponsored Ad. Save up to $400 on select Intel desktops Shop Now." [ref=f13e3] [cursor=pointer]:
+              - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjssRbqwXhhEWOWVv6nSjQ5U_3UytBbNrRGIuItm0e0QuQ_I9n8gHO7-Bm3xeni4Xum6GfjPo5Z8zAIG0we_17oKAPq4Ea3CpwyQhkp8aefhVyvfqAhGlmvQmGNlOuX7Rk27L3LoyhHQTdyHLKa-u1cRn3lZWd5-cLunnAbJQQwVfGeZ2VuP49miCAX5O0CxRlEvhNZCjjxCR3dwyVbTm3ECJ_GWNcwzkihNbK7ApYIvPu-PcQYQjg3kt0pN9fVoAzDuyuA1kZ59HRaL4oDjWT_WNpQJEqho7KmnLoUOn81teYfVlSnnXcT2rXtgX_Mfd7kWJ4Ecz3K8S5gPcNMeLMZGqKarDQNCeuCe5RV7_jXSQKzaJTA9z-sf57IrQyPaUTo2BosNLy4-AYvBPRadbtAe5tuMrthu5YJUyatPOYg&sai=AMfl-YQQLmH4ug8rghOns3IpPz67UAOeNLx14NFFxFX8E36K7ENAOWdq4FMh4E5lpowOUncNvp44acwZfyFx5RRX-dROQ-1HMVoUdT5Htvq-nsvN_QLJNlddQ0rW152gpegkY4RROm_IkIOay3UYXPMsaepkwjo_4ItspakZeut0bGX05HB_Kl5CaKWTo6Zulq6qw_ZlZThRvQy-9NsS6Ep9szezmcCgEgu5gQtWM8D9cQzYeaa4jusN8XQt1xJUGU-1EcU0WQYE8CL6iJbSNw8gLFzbeKJGtJdnlN8aSALfHeTyk_VOvVk08GrIut80mmh1VoDBCR0NLdEKEO91EUmE8WM8Zuu9SMD-pcLwX0vIX0THmIWcp27IzIm9HtiCGQFfXqVCjQnK79RBsi5sybHyymUO&sig=Cg0ArKJSzEadrIyqNNGuEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https%3A%2F%2Fwww.bestbuy.ca%2Fen-ca%2Fcollection%2Fintel-gaming-desktops-on-sale%2Fblt52a25211d8a9965f%3Fmnp%3D4456175714_26-05-22_dsmdf_ch_computers_intel_maypcgaming
+              - img "Sponsored Ad. Save up to $400 on select Intel desktops Shop Now." [ref=f13e4]
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - generic [ref=e153]:
+                - heading "Early Summer Sale" [level=2] [ref=e154]
+                - img "Early Summer Sale" [ref=e156]
+                - heading "Cool tech. Hot prices." [level=3] [ref=e157]
+                - link "Shop Now" [ref=e159] [cursor=pointer]:
+                  - /url: /en-ca/collection/shop-all-deals/16074?icmp=home_grid1_global_tier1event
+                  - generic [ref=e160]: Shop Now
+              - img [ref=e161]
+            - generic [ref=e163]:
+              - generic [ref=e167]:
+                - heading "Ultimate PC Gaming Sale - Sponsored by Lenovo and Intel" [level=2] [ref=e168]
+                - img "Ultimate PC Gaming Sale - Sponsored by Lenovo and Intel" [ref=e170]
+                - heading "Get amazing deals on gaming hardware, accessories, and more." [level=3] [ref=e171]
+                - link "Shop Now" [ref=e173] [cursor=pointer]:
+                  - /url: /en-ca/collection/pc-gaming-sale/54087?icmp=home_grid2_computing_ultimate_pc_gaming_sale
+                  - generic [ref=e174]: Shop Now
+              - img [ref=e175]
+            - generic [ref=e177]:
+              - generic [ref=e181]:
+                - heading "Save up to 40% on some of our top‑selling major appliances." [level=3] [ref=e182]
+                - link "Shop Now" [ref=e184] [cursor=pointer]:
+                  - /url: /en-ca/collection/major-appliances-top-selling-products-on-sale/bltf3d7f6cfcbfdffc7?icmp=home_grid3_ma
+                  - generic [ref=e185]: Shop Now
+              - img [ref=e186]
+            - generic [ref=e188]:
+              - generic [ref=e192]:
+                - heading "Save up to $700 on select smart TVs." [level=3] [ref=e193]
+                - link "Shop Now" [ref=e195] [cursor=pointer]:
+                  - /url: /en-ca/collection/smart-tvs-on-sale/79087?icmp=home_grid4_smart_tvs_on_sale
+                  - generic [ref=e196]: Shop Now
+              - img [ref=e197]
+          - generic [ref=e199]:
+            - region "Savings so good, they’re only here today.*" [ref=e200]:
+              - generic [ref=e201]:
+                - img "Deal of the Day" [ref=e203]
+                - heading "Savings so good, they’re only here today.*" [level=3] [ref=e205]
+                - link "Shop Today's Deals" [ref=e207] [cursor=pointer]:
+                  - /url: /en-ca/event/deal-of-the-day/bltd956055b3ccf4c79?icmp=home_fsl_daily_deal
+                  - generic [ref=e208]: Shop Today's Deals
+              - generic [ref=e213]:
+                - list [ref=e215]:
+                  - listitem [ref=e216]:
+                    - generic [ref=e220]:
+                      - link [ref=e222] [cursor=pointer]:
+                        - /url: /en-ca/product/roborock-s8-maxv-ultra-robot-vacuum-and-mop-with-flexiarm-design-side-brush-reactive-ai-2-0-obstacle-avoidance-and-8-in-1-rockdock-ultra-pet-vacuum-white/18145277
+                      - generic [ref=e227]:
+                        - link "Roborock S8 MaxV Ultra Robot Vacuum and Mop with FlexiArm Design Side Brush, Reactive AI 2.0 Obstacle Avoidance and 8-in-1 RockDock Ultra, Pet Vacuum, White 4.57 stars out of 5 with 389 reviews Ends Today $949.99 SAVE $1,650" [ref=e228] [cursor=pointer]:
+                          - /url: /en-ca/product/roborock-s8-maxv-ultra-robot-vacuum-and-mop-with-flexiarm-design-side-brush-reactive-ai-2-0-obstacle-avoidance-and-8-in-1-rockdock-ultra-pet-vacuum-white/18145277
+                          - heading "Roborock S8 MaxV Ultra Robot Vacuum and Mop with FlexiArm Design Side Brush, Reactive AI 2.0 Obstacle Avoidance and 8-in-1 RockDock Ultra, Pet Vacuum, White" [level=3] [ref=e229]:
+                            - generic [ref=e230]: Roborock S8 MaxV Ultra Robot Vacuum and Mop with FlexiArm Design Side Brush, Reactive AI 2.0 Obstacle Avoidance and 8-in-1 RockDock Ultra, Pet Vacuum, White
+                        - link "4.57 stars out of 5 with 389 reviews" [ref=e231] [cursor=pointer]:
+                          - /url: /en-ca/product/roborock-s8-maxv-ultra-robot-vacuum-and-mop-with-flexiarm-design-side-brush-reactive-ai-2-0-obstacle-avoidance-and-8-in-1-rockdock-ultra-pet-vacuum-white/18145277?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "4.57 stars out of 5 with 389 reviews" [ref=e232]:
+                            - generic [ref=e233]:
+                              - generic [ref=e234]:
+                                - generic [ref=e235]:
+                                  - img [ref=e236]
+                                  - img [ref=e239]
+                                - generic [ref=e241]:
+                                  - img [ref=e242]
+                                  - img [ref=e245]
+                                - generic [ref=e247]:
+                                  - img [ref=e248]
+                                  - img [ref=e251]
+                                - generic [ref=e253]:
+                                  - img [ref=e254]
+                                  - img [ref=e257]
+                                - generic [ref=e259]:
+                                  - img [ref=e260]
+                                  - img [ref=e263]
+                              - generic [ref=e266]: (389)
+                        - generic [ref=e268]: Ends Today
+                        - generic [ref=e270]:
+                          - generic [ref=e271]:
+                            - generic [ref=e272]: $949.99
+                            - generic [ref=e274]: $949.99
+                          - generic [ref=e275]: SAVE $1,650
+                  - listitem [ref=e276]:
+                    - generic [ref=e280]:
+                      - link [ref=e282] [cursor=pointer]:
+                        - /url: /en-ca/product/wybot-c2-cordless-robotic-pool-cleaner-powerful-triple-motor-suction-dual-filtration-180-min-runtime-smart-navigation-for-in-ground-above-ground-pools/19799396
+                      - generic [ref=e287]:
+                        - link "WYBOT C2 Cordless Robotic Pool Cleaner, Powerful Triple-Motor Suction, Dual Filtration, 180-Min Runtime & Smart Navigation for In-Ground/Above-Ground Pools 0 stars out of 5 with 0 reviews Ends Today $598.88 SAVE $401" [ref=e288] [cursor=pointer]:
+                          - /url: /en-ca/product/wybot-c2-cordless-robotic-pool-cleaner-powerful-triple-motor-suction-dual-filtration-180-min-runtime-smart-navigation-for-in-ground-above-ground-pools/19799396
+                          - heading "WYBOT C2 Cordless Robotic Pool Cleaner, Powerful Triple-Motor Suction, Dual Filtration, 180-Min Runtime & Smart Navigation for In-Ground/Above-Ground Pools" [level=3] [ref=e289]:
+                            - generic [ref=e290]: WYBOT C2 Cordless Robotic Pool Cleaner, Powerful Triple-Motor Suction, Dual Filtration, 180-Min Runtime & Smart Navigation for In-Ground/Above-Ground Pools
+                        - link "0 stars out of 5 with 0 reviews" [ref=e291] [cursor=pointer]:
+                          - /url: /en-ca/product/wybot-c2-cordless-robotic-pool-cleaner-powerful-triple-motor-suction-dual-filtration-180-min-runtime-smart-navigation-for-in-ground-above-ground-pools/19799396?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "0 stars out of 5 with 0 reviews" [ref=e292]:
+                            - generic [ref=e293]:
+                              - generic [ref=e294]:
+                                - img [ref=e296]
+                                - img [ref=e299]
+                                - img [ref=e302]
+                                - img [ref=e305]
+                                - img [ref=e308]
+                              - generic [ref=e311]: (0)
+                        - generic [ref=e313]: Ends Today
+                        - generic [ref=e315]:
+                          - generic [ref=e316]:
+                            - generic [ref=e317]: $598.88
+                            - generic [ref=e319]: $598.88
+                          - generic [ref=e320]: SAVE $401
+                  - listitem [ref=e321]:
+                    - generic [ref=e325]:
+                      - link [ref=e327] [cursor=pointer]:
+                        - /url: /en-ca/product/aiper-sg-pro-cordless-robotic-pool-cleaner-for-in-ground-pools-up-to-1600sq-ft-automatic-pool-vacuum/17209868
+                      - generic [ref=e332]:
+                        - link "Aiper SG Pro - Cordless Robotic Pool Cleaner for In-ground Pools up to 1600sq.ft, Automatic Pool Vacuum 4.62 stars out of 5 with 76 reviews Ends Today $579.99 SAVE $620" [ref=e333] [cursor=pointer]:
+                          - /url: /en-ca/product/aiper-sg-pro-cordless-robotic-pool-cleaner-for-in-ground-pools-up-to-1600sq-ft-automatic-pool-vacuum/17209868
+                          - heading "Aiper SG Pro - Cordless Robotic Pool Cleaner for In-ground Pools up to 1600sq.ft, Automatic Pool Vacuum" [level=3] [ref=e334]:
+                            - generic [ref=e335]: Aiper SG Pro - Cordless Robotic Pool Cleaner for In-ground Pools up to 1600sq.ft, Automatic Pool Vacuum
+                        - link "4.62 stars out of 5 with 76 reviews" [ref=e336] [cursor=pointer]:
+                          - /url: /en-ca/product/aiper-sg-pro-cordless-robotic-pool-cleaner-for-in-ground-pools-up-to-1600sq-ft-automatic-pool-vacuum/17209868?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "4.62 stars out of 5 with 76 reviews" [ref=e337]:
+                            - generic [ref=e338]:
+                              - generic [ref=e339]:
+                                - generic [ref=e340]:
+                                  - img [ref=e341]
+                                  - img [ref=e344]
+                                - generic [ref=e346]:
+                                  - img [ref=e347]
+                                  - img [ref=e350]
+                                - generic [ref=e352]:
+                                  - img [ref=e353]
+                                  - img [ref=e356]
+                                - generic [ref=e358]:
+                                  - img [ref=e359]
+                                  - img [ref=e362]
+                                - generic [ref=e364]:
+                                  - img [ref=e365]
+                                  - img [ref=e368]
+                              - generic [ref=e371]: (76)
+                        - generic [ref=e373]: Ends Today
+                        - generic [ref=e375]:
+                          - generic [ref=e376]:
+                            - generic [ref=e377]: $579.99
+                            - generic [ref=e379]: $579.99
+                          - generic [ref=e380]: SAVE $620
+                  - listitem [ref=e381]:
+                    - generic [ref=e385]:
+                      - link [ref=e387] [cursor=pointer]:
+                        - /url: /en-ca/product/aiper-scuba-n1-with-surfer-m1-cordless-robotic-pool-cleaner-for-in-ground-pools-up-to-1600sq-ft-with-solar-pool-skimmer/18927031
+                      - generic [ref=e392]:
+                        - link "Aiper Scuba N1 with Surfer M1 - Cordless Robotic Pool Cleaner for In-Ground Pools up to 1600sq.ft with Solar Pool Skimmer 0 stars out of 5 with 0 reviews Ends Today $1079.98 SAVE $920" [ref=e393] [cursor=pointer]:
+                          - /url: /en-ca/product/aiper-scuba-n1-with-surfer-m1-cordless-robotic-pool-cleaner-for-in-ground-pools-up-to-1600sq-ft-with-solar-pool-skimmer/18927031
+                          - heading "Aiper Scuba N1 with Surfer M1 - Cordless Robotic Pool Cleaner for In-Ground Pools up to 1600sq.ft with Solar Pool Skimmer" [level=3] [ref=e394]:
+                            - generic [ref=e395]: Aiper Scuba N1 with Surfer M1 - Cordless Robotic Pool Cleaner for In-Ground Pools up to 1600sq.ft with Solar Pool Skimmer
+                        - link "0 stars out of 5 with 0 reviews" [ref=e396] [cursor=pointer]:
+                          - /url: /en-ca/product/aiper-scuba-n1-with-surfer-m1-cordless-robotic-pool-cleaner-for-in-ground-pools-up-to-1600sq-ft-with-solar-pool-skimmer/18927031?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "0 stars out of 5 with 0 reviews" [ref=e397]:
+                            - generic [ref=e398]:
+                              - generic [ref=e399]:
+                                - img [ref=e401]
+                                - img [ref=e404]
+                                - img [ref=e407]
+                                - img [ref=e410]
+                                - img [ref=e413]
+                              - generic [ref=e416]: (0)
+                        - generic [ref=e418]: Ends Today
+                        - generic [ref=e420]:
+                          - generic [ref=e421]:
+                            - generic [ref=e422]: $1079.98
+                            - generic [ref=e424]: $1,079.98
+                          - generic [ref=e425]: SAVE $920
+                  - listitem [ref=e426]:
+                    - generic [ref=e430]:
+                      - link [ref=e432] [cursor=pointer]:
+                        - /url: /en-ca/product/roborock-saros-10-robot-vacuum-and-mop-with-22-000-pa-suction-reactive-ai-3-0-obstacle-avoidance-ultra-thin-auto-detachable-mop-0-hair-tangling-hot-water-moping-white/19202362
+                      - generic [ref=e437]:
+                        - link "Roborock Saros 10 Robot Vacuum and Mop with 22,000 Pa Suction, Reactive AI 3.0 Obstacle Avoidance, Ultra Thin, Auto Detachable Mop, 0% Hair Tangling, Hot Water Moping, White 4.78 stars out of 5 with 143 reviews Ends Today $1199.99 SAVE $1,100" [ref=e438] [cursor=pointer]:
+                          - /url: /en-ca/product/roborock-saros-10-robot-vacuum-and-mop-with-22-000-pa-suction-reactive-ai-3-0-obstacle-avoidance-ultra-thin-auto-detachable-mop-0-hair-tangling-hot-water-moping-white/19202362
+                          - heading "Roborock Saros 10 Robot Vacuum and Mop with 22,000 Pa Suction, Reactive AI 3.0 Obstacle Avoidance, Ultra Thin, Auto Detachable Mop, 0% Hair Tangling, Hot Water Moping, White" [level=3] [ref=e439]:
+                            - generic [ref=e440]: Roborock Saros 10 Robot Vacuum and Mop with 22,000 Pa Suction, Reactive AI 3.0 Obstacle Avoidance, Ultra Thin, Auto Detachable Mop, 0% Hair Tangling, Hot Water Moping, White
+                        - link "4.78 stars out of 5 with 143 reviews" [ref=e441] [cursor=pointer]:
+                          - /url: /en-ca/product/roborock-saros-10-robot-vacuum-and-mop-with-22-000-pa-suction-reactive-ai-3-0-obstacle-avoidance-ultra-thin-auto-detachable-mop-0-hair-tangling-hot-water-moping-white/19202362?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "4.78 stars out of 5 with 143 reviews" [ref=e442]:
+                            - generic [ref=e443]:
+                              - generic [ref=e444]:
+                                - generic [ref=e445]:
+                                  - img [ref=e446]
+                                  - img [ref=e449]
+                                - generic [ref=e451]:
+                                  - img [ref=e452]
+                                  - img [ref=e455]
+                                - generic [ref=e457]:
+                                  - img [ref=e458]
+                                  - img [ref=e461]
+                                - generic [ref=e463]:
+                                  - img [ref=e464]
+                                  - img [ref=e467]
+                                - generic [ref=e469]:
+                                  - img [ref=e470]
+                                  - img [ref=e473]
+                              - generic [ref=e476]: (143)
+                        - generic [ref=e478]: Ends Today
+                        - generic [ref=e480]:
+                          - generic [ref=e481]:
+                            - generic [ref=e482]: $1199.99
+                            - generic [ref=e484]: $1,199.99
+                          - generic [ref=e485]: SAVE $1,100
+                  - listitem [ref=e486]:
+                    - generic [ref=e490]:
+                      - link [ref=e492] [cursor=pointer]:
+                        - /url: /en-ca/product/betta-se-plus-solar-powered-robotic-pool-skimmer-with-24-7-continuous-cleaning-power-dual-charging-options-twin-salt-chlorine-tolerant-motors-and-shallow-water-safeguard/19782088
+                      - generic [ref=e497]:
+                        - link "Betta SE Plus - Solar-Powered Robotic Pool Skimmer with 24/7 Continuous Cleaning Power, Dual Charging Options, Twin Salt Chlorine Tolerant Motors, and Shallow Water Safeguard 0 stars out of 5 with 0 reviews Ends Today $549.9 SAVE $200" [ref=e498] [cursor=pointer]:
+                          - /url: /en-ca/product/betta-se-plus-solar-powered-robotic-pool-skimmer-with-24-7-continuous-cleaning-power-dual-charging-options-twin-salt-chlorine-tolerant-motors-and-shallow-water-safeguard/19782088
+                          - heading "Betta SE Plus - Solar-Powered Robotic Pool Skimmer with 24/7 Continuous Cleaning Power, Dual Charging Options, Twin Salt Chlorine Tolerant Motors, and Shallow Water Safeguard" [level=3] [ref=e499]:
+                            - generic [ref=e500]: Betta SE Plus - Solar-Powered Robotic Pool Skimmer with 24/7 Continuous Cleaning Power, Dual Charging Options, Twin Salt Chlorine Tolerant Motors, and Shallow Water Safeguard
+                        - link "0 stars out of 5 with 0 reviews" [ref=e501] [cursor=pointer]:
+                          - /url: /en-ca/product/betta-se-plus-solar-powered-robotic-pool-skimmer-with-24-7-continuous-cleaning-power-dual-charging-options-twin-salt-chlorine-tolerant-motors-and-shallow-water-safeguard/19782088?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "0 stars out of 5 with 0 reviews" [ref=e502]:
+                            - generic [ref=e503]:
+                              - generic [ref=e504]:
+                                - img [ref=e506]
+                                - img [ref=e509]
+                                - img [ref=e512]
+                                - img [ref=e515]
+                                - img [ref=e518]
+                              - generic [ref=e521]: (0)
+                        - generic [ref=e523]: Ends Today
+                        - generic [ref=e525]:
+                          - generic [ref=e526]:
+                            - generic [ref=e527]: $549.9
+                            - generic [ref=e529]: $549.90
+                          - generic [ref=e530]: SAVE $200
+                  - listitem [ref=e531]:
+                    - generic [ref=e535]:
+                      - link [ref=e537] [cursor=pointer]:
+                        - /url: /en-ca/product/unitree-g1-humanoid-ai-robot/19842385
+                      - generic [ref=e542]:
+                        - link "Unitree G1 Humanoid AI Robot 0 stars out of 5 with 0 reviews Ends Today $23098 SAVE $2,602" [ref=e543] [cursor=pointer]:
+                          - /url: /en-ca/product/unitree-g1-humanoid-ai-robot/19842385
+                          - heading "Unitree G1 Humanoid AI Robot" [level=3] [ref=e544]:
+                            - generic [ref=e545]: Unitree G1 Humanoid AI Robot
+                        - link "0 stars out of 5 with 0 reviews" [ref=e546] [cursor=pointer]:
+                          - /url: /en-ca/product/unitree-g1-humanoid-ai-robot/19842385?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "0 stars out of 5 with 0 reviews" [ref=e547]:
+                            - generic [ref=e548]:
+                              - generic [ref=e549]:
+                                - img [ref=e551]
+                                - img [ref=e554]
+                                - img [ref=e557]
+                                - img [ref=e560]
+                                - img [ref=e563]
+                              - generic [ref=e566]: (0)
+                        - generic [ref=e568]: Ends Today
+                        - generic [ref=e570]:
+                          - generic [ref=e571]:
+                            - generic [ref=e572]: $23098
+                            - generic [ref=e574]: $23,098.00
+                          - generic [ref=e575]: SAVE $2,602
+                  - listitem [ref=e576]:
+                    - generic [ref=e580]:
+                      - link [ref=e582] [cursor=pointer]:
+                        - /url: /en-ca/product/roborock-q7-m5-robot-vacuum-and-mop-upgraded-from-q5max-self-empty-dock-10000pa-suction-dual-anti-tangle-system-for-pet-hair-carpet-precisenselidar-navigation-app-control/19815215
+                      - generic [ref=e587]:
+                        - link "Roborock Q7 M5+ Robot Vacuum and Mop, Upgraded from Q5Max+, Self-Empty Dock, 10000Pa Suction, Dual Anti-Tangle System for Pet Hair & Carpet, PreciSenseLiDAR Navigation, App Control 4.75 stars out of 5 with 122 reviews Ends Today $289.99 SAVE $360" [ref=e588] [cursor=pointer]:
+                          - /url: /en-ca/product/roborock-q7-m5-robot-vacuum-and-mop-upgraded-from-q5max-self-empty-dock-10000pa-suction-dual-anti-tangle-system-for-pet-hair-carpet-precisenselidar-navigation-app-control/19815215
+                          - heading "Roborock Q7 M5+ Robot Vacuum and Mop, Upgraded from Q5Max+, Self-Empty Dock, 10000Pa Suction, Dual Anti-Tangle System for Pet Hair & Carpet, PreciSenseLiDAR Navigation, App Control" [level=3] [ref=e589]:
+                            - generic [ref=e590]: Roborock Q7 M5+ Robot Vacuum and Mop, Upgraded from Q5Max+, Self-Empty Dock, 10000Pa Suction, Dual Anti-Tangle System for Pet Hair & Carpet, PreciSenseLiDAR Navigation, App Control
+                        - link "4.75 stars out of 5 with 122 reviews" [ref=e591] [cursor=pointer]:
+                          - /url: /en-ca/product/roborock-q7-m5-robot-vacuum-and-mop-upgraded-from-q5max-self-empty-dock-10000pa-suction-dual-anti-tangle-system-for-pet-hair-carpet-precisenselidar-navigation-app-control/19815215?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "4.75 stars out of 5 with 122 reviews" [ref=e592]:
+                            - generic [ref=e593]:
+                              - generic [ref=e594]:
+                                - generic [ref=e595]:
+                                  - img [ref=e596]
+                                  - img [ref=e599]
+                                - generic [ref=e601]:
+                                  - img [ref=e602]
+                                  - img [ref=e605]
+                                - generic [ref=e607]:
+                                  - img [ref=e608]
+                                  - img [ref=e611]
+                                - generic [ref=e613]:
+                                  - img [ref=e614]
+                                  - img [ref=e617]
+                                - generic [ref=e619]:
+                                  - img [ref=e620]
+                                  - img [ref=e623]
+                              - generic [ref=e626]: (122)
+                        - generic [ref=e628]: Ends Today
+                        - generic [ref=e630]:
+                          - generic [ref=e631]:
+                            - generic [ref=e632]: $289.99
+                            - generic [ref=e634]: $289.99
+                          - generic [ref=e635]: SAVE $360
+                  - listitem [ref=e636]:
+                    - generic [ref=e640]:
+                      - link [ref=e642] [cursor=pointer]:
+                        - /url: /en-ca/product/roborock-qrevo-pro-robot-vacuum-and-mop-with-flexiarm-design-edge-mopping-dynamic-hot-water-mop-washing-and-auto-mop-drying-intelligent-dirt-detection-hyperforce-suction/18145276
+                      - generic [ref=e647]:
+                        - link "Roborock Qrevo Pro Robot Vacuum and Mop with FlexiArm Design Edge Mopping, Dynamic Hot Water Mop Washing and Auto Mop Drying, Intelligent Dirt Detection, HyperForce Suction 4.68 stars out of 5 with 280 reviews Ends Today $629.99 SAVE $870" [ref=e648] [cursor=pointer]:
+                          - /url: /en-ca/product/roborock-qrevo-pro-robot-vacuum-and-mop-with-flexiarm-design-edge-mopping-dynamic-hot-water-mop-washing-and-auto-mop-drying-intelligent-dirt-detection-hyperforce-suction/18145276
+                          - heading "Roborock Qrevo Pro Robot Vacuum and Mop with FlexiArm Design Edge Mopping, Dynamic Hot Water Mop Washing and Auto Mop Drying, Intelligent Dirt Detection, HyperForce Suction" [level=3] [ref=e649]:
+                            - generic [ref=e650]: Roborock Qrevo Pro Robot Vacuum and Mop with FlexiArm Design Edge Mopping, Dynamic Hot Water Mop Washing and Auto Mop Drying, Intelligent Dirt Detection, HyperForce Suction
+                        - link "4.68 stars out of 5 with 280 reviews" [ref=e651] [cursor=pointer]:
+                          - /url: /en-ca/product/roborock-qrevo-pro-robot-vacuum-and-mop-with-flexiarm-design-edge-mopping-dynamic-hot-water-mop-washing-and-auto-mop-drying-intelligent-dirt-detection-hyperforce-suction/18145276?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "4.68 stars out of 5 with 280 reviews" [ref=e652]:
+                            - generic [ref=e653]:
+                              - generic [ref=e654]:
+                                - generic [ref=e655]:
+                                  - img [ref=e656]
+                                  - img [ref=e659]
+                                - generic [ref=e661]:
+                                  - img [ref=e662]
+                                  - img [ref=e665]
+                                - generic [ref=e667]:
+                                  - img [ref=e668]
+                                  - img [ref=e671]
+                                - generic [ref=e673]:
+                                  - img [ref=e674]
+                                  - img [ref=e677]
+                                - generic [ref=e679]:
+                                  - img [ref=e680]
+                                  - img [ref=e683]
+                              - generic [ref=e686]: (280)
+                        - generic [ref=e688]: Ends Today
+                        - generic [ref=e690]:
+                          - generic [ref=e691]:
+                            - generic [ref=e692]: $629.99
+                            - generic [ref=e694]: $629.99
+                          - generic [ref=e695]: SAVE $870
+                  - listitem [ref=e696]:
+                    - generic [ref=e700]:
+                      - link [ref=e702] [cursor=pointer]:
+                        - /url: /en-ca/product/greenworks-24v-130-mph-270-cfm-brushless-leaf-blower-1-3-0ah-battery-and-1-30w-type-c-battery-30-ft-cord-included/19816262
+                      - generic [ref=e707]:
+                        - link "Greenworks 24V 130 MPH - 270 CFM Brushless Leaf Blower, (1) 3.0Ah Battery and (1) 30W Type-C Battery (30-FT Cord) Included 0 stars out of 5 with 0 reviews Ends Today $114.99 SAVE $65" [ref=e708] [cursor=pointer]:
+                          - /url: /en-ca/product/greenworks-24v-130-mph-270-cfm-brushless-leaf-blower-1-3-0ah-battery-and-1-30w-type-c-battery-30-ft-cord-included/19816262
+                          - heading "Greenworks 24V 130 MPH - 270 CFM Brushless Leaf Blower, (1) 3.0Ah Battery and (1) 30W Type-C Battery (30-FT Cord) Included" [level=3] [ref=e709]:
+                            - generic [ref=e710]: Greenworks 24V 130 MPH - 270 CFM Brushless Leaf Blower, (1) 3.0Ah Battery and (1) 30W Type-C Battery (30-FT Cord) Included
+                        - link "0 stars out of 5 with 0 reviews" [ref=e711] [cursor=pointer]:
+                          - /url: /en-ca/product/greenworks-24v-130-mph-270-cfm-brushless-leaf-blower-1-3-0ah-battery-and-1-30w-type-c-battery-30-ft-cord-included/19816262?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "0 stars out of 5 with 0 reviews" [ref=e712]:
+                            - generic [ref=e713]:
+                              - generic [ref=e714]:
+                                - img [ref=e716]
+                                - img [ref=e719]
+                                - img [ref=e722]
+                                - img [ref=e725]
+                                - img [ref=e728]
+                              - generic [ref=e731]: (0)
+                        - generic [ref=e733]: Ends Today
+                        - generic [ref=e735]:
+                          - generic [ref=e736]:
+                            - generic [ref=e737]: $114.99
+                            - generic [ref=e739]: $114.99
+                          - generic [ref=e740]: SAVE $65
+                  - listitem [ref=e741]:
+                    - generic [ref=e745]:
+                      - link [ref=e747] [cursor=pointer]:
+                        - /url: /en-ca/product/roborock-f25-ace-cordless-wet-dry-vacuum-cleaner-floor-washer-smooth-maneuvers-with-al-enhanced-slidetech-2-0-zero-tangle-streak-free/19298966
+                      - generic [ref=e752]:
+                        - link "Roborock F25 ACE Cordless Wet Dry Vacuum Cleaner, Floor Washer, Smooth Maneuvers with Al Enhanced SlideTech 2.0, Zero-Tangle & Streak-Free 4.75 stars out of 5 with 16 reviews Ends Today $499.99 SAVE $300" [ref=e753] [cursor=pointer]:
+                          - /url: /en-ca/product/roborock-f25-ace-cordless-wet-dry-vacuum-cleaner-floor-washer-smooth-maneuvers-with-al-enhanced-slidetech-2-0-zero-tangle-streak-free/19298966
+                          - heading "Roborock F25 ACE Cordless Wet Dry Vacuum Cleaner, Floor Washer, Smooth Maneuvers with Al Enhanced SlideTech 2.0, Zero-Tangle & Streak-Free" [level=3] [ref=e754]:
+                            - generic [ref=e755]: Roborock F25 ACE Cordless Wet Dry Vacuum Cleaner, Floor Washer, Smooth Maneuvers with Al Enhanced SlideTech 2.0, Zero-Tangle & Streak-Free
+                        - link "4.75 stars out of 5 with 16 reviews" [ref=e756] [cursor=pointer]:
+                          - /url: /en-ca/product/roborock-f25-ace-cordless-wet-dry-vacuum-cleaner-floor-washer-smooth-maneuvers-with-al-enhanced-slidetech-2-0-zero-tangle-streak-free/19298966?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "4.75 stars out of 5 with 16 reviews" [ref=e757]:
+                            - generic [ref=e758]:
+                              - generic [ref=e759]:
+                                - generic [ref=e760]:
+                                  - img [ref=e761]
+                                  - img [ref=e764]
+                                - generic [ref=e766]:
+                                  - img [ref=e767]
+                                  - img [ref=e770]
+                                - generic [ref=e772]:
+                                  - img [ref=e773]
+                                  - img [ref=e776]
+                                - generic [ref=e778]:
+                                  - img [ref=e779]
+                                  - img [ref=e782]
+                                - generic [ref=e784]:
+                                  - img [ref=e785]
+                                  - img [ref=e788]
+                              - generic [ref=e791]: (16)
+                        - generic [ref=e793]: Ends Today
+                        - generic [ref=e795]:
+                          - generic [ref=e796]:
+                            - generic [ref=e797]: $499.99
+                            - generic [ref=e799]: $499.99
+                          - generic [ref=e800]: SAVE $300
+                  - listitem [ref=e801]:
+                    - generic [ref=e805]:
+                      - link [ref=e807] [cursor=pointer]:
+                        - /url: /en-ca/product/vevor-2000-psi-electric-power-washer-max-1-65-gpm-pressure-washer-with-30-ft-hose-reel-5-quick-connect-nozzles-etl-listed/19197252
+                      - generic [ref=e812]:
+                        - link "VEVOR 2000 PSI Electric Power Washer, Max 1.65 GPM Pressure Washer with 30 ft Hose & Reel, 5 Quick Connect Nozzles, ETL Listed 0 stars out of 5 with 0 reviews Ends Today $115.99 SAVE $70" [ref=e813] [cursor=pointer]:
+                          - /url: /en-ca/product/vevor-2000-psi-electric-power-washer-max-1-65-gpm-pressure-washer-with-30-ft-hose-reel-5-quick-connect-nozzles-etl-listed/19197252
+                          - heading "VEVOR 2000 PSI Electric Power Washer, Max 1.65 GPM Pressure Washer with 30 ft Hose & Reel, 5 Quick Connect Nozzles, ETL Listed" [level=3] [ref=e814]:
+                            - generic [ref=e815]: VEVOR 2000 PSI Electric Power Washer, Max 1.65 GPM Pressure Washer with 30 ft Hose & Reel, 5 Quick Connect Nozzles, ETL Listed
+                        - link "0 stars out of 5 with 0 reviews" [ref=e816] [cursor=pointer]:
+                          - /url: /en-ca/product/vevor-2000-psi-electric-power-washer-max-1-65-gpm-pressure-washer-with-30-ft-hose-reel-5-quick-connect-nozzles-etl-listed/19197252?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "0 stars out of 5 with 0 reviews" [ref=e817]:
+                            - generic [ref=e818]:
+                              - generic [ref=e819]:
+                                - img [ref=e821]
+                                - img [ref=e824]
+                                - img [ref=e827]
+                                - img [ref=e830]
+                                - img [ref=e833]
+                              - generic [ref=e836]: (0)
+                        - generic [ref=e838]: Ends Today
+                        - generic [ref=e840]:
+                          - generic [ref=e841]:
+                            - generic [ref=e842]: $115.99
+                            - generic [ref=e844]: $115.99
+                          - generic [ref=e845]: SAVE $70
+                  - listitem [ref=e846]:
+                    - generic [ref=e850]:
+                      - link [ref=e852] [cursor=pointer]:
+                        - /url: /en-ca/product/wybot-a1-robotic-pool-cleaner-dual-layer-filtration-120-min-runtime-powerful-cordless-pool-vacuum-for-above-ground-flat-pools-efficient-debris-removal-auto-parking-design/19801093
+                      - generic [ref=e857]:
+                        - link "WYBOT A1 Robotic Pool Cleaner – Dual-Layer Filtration, 120-Min Runtime, Powerful Cordless Pool Vacuum for Above-Ground & Flat Pools, Efficient Debris Removal & Auto-Parking Design 0 stars out of 5 with 0 reviews Ends Today $198.99 SAVE $301" [ref=e858] [cursor=pointer]:
+                          - /url: /en-ca/product/wybot-a1-robotic-pool-cleaner-dual-layer-filtration-120-min-runtime-powerful-cordless-pool-vacuum-for-above-ground-flat-pools-efficient-debris-removal-auto-parking-design/19801093
+                          - heading "WYBOT A1 Robotic Pool Cleaner – Dual-Layer Filtration, 120-Min Runtime, Powerful Cordless Pool Vacuum for Above-Ground & Flat Pools, Efficient Debris Removal & Auto-Parking Design" [level=3] [ref=e859]:
+                            - generic [ref=e860]: WYBOT A1 Robotic Pool Cleaner – Dual-Layer Filtration, 120-Min Runtime, Powerful Cordless Pool Vacuum for Above-Ground & Flat Pools, Efficient Debris Removal & Auto-Parking Design
+                        - link "0 stars out of 5 with 0 reviews" [ref=e861] [cursor=pointer]:
+                          - /url: /en-ca/product/wybot-a1-robotic-pool-cleaner-dual-layer-filtration-120-min-runtime-powerful-cordless-pool-vacuum-for-above-ground-flat-pools-efficient-debris-removal-auto-parking-design/19801093?icmp=ratings_reviews&referrer=Ratings+and+Review#reviews
+                          - img "0 stars out of 5 with 0 reviews" [ref=e862]:
+                            - generic [ref=e863]:
+                              - generic [ref=e864]:
+                                - img [ref=e866]
+                                - img [ref=e869]
+                                - img [ref=e872]
+                                - img [ref=e875]
+                                - img [ref=e878]
+                              - generic [ref=e881]: (0)
+                        - generic [ref=e883]: Ends Today
+                        - generic [ref=e885]:
+                          - generic [ref=e886]:
+                            - generic [ref=e887]: $198.99
+                            - generic [ref=e889]: $198.99
+                          - generic [ref=e890]: SAVE $301
+                - generic [ref=e892]:
+                  - generic [ref=e894]:
+                    - button [disabled]:
+                      - img
+                  - button "Next Slide" [ref=e897] [cursor=pointer]:
+                    - img [ref=e898]
+            - img [ref=e900]
+          - generic [ref=e905]:
+            - iframe [ref=e908]:
+              - 'link "Sponsored Ad. Introducing Sony’s newest headphones: 1000X THE COLLEXION. Shop Now." [ref=f14e3] [cursor=pointer]':
+                - /url: https://adclick.g.doubleclick.net/pcs/click?xai=AKAOjstL6rMtZiaEfSJqcTtbGvwOET3SrQk_uFm1Ckw89JEev2MNPq7sVMhA1lyYADw3pOUH0XxSGLwS353wCY-eke6ZGarkgne8NsC9qqDe_lXgBc8UIbKox7dDI7U_7jpGoxbnprbBaUSiEmIeFP5BcxcLwyVjWaIoMBvzyPS0iak1lckn1yDHAiq4aHtC4ve1vJ4gJQZJ4s8OFJN1LYY2AAdBI5lLPEfti_1Bn9UDz1GwoaxN8gvPyTEJcAWVr0YjqZLIDxaZ08vFnDAni3huvgjVxU37KwIeVYEoECPM_9xUkn6LO3ZylshoDcS0UT2ONQlRy48azPual8MvALg3Mw0AavM5PcyvQZwGmqj2hxly1LxuTIqRl66dbLQGr_UaV0B-ynjlrOY2eYk90GXgpb7BFVfTW_1uzkqGolpKuXmm&sai=AMfl-YQOfp-mYlNvFtvyrt4CxbzEy6OSUS00fzQuXnB6R7-gDTFg_6UXFpfaFvq0vo6ypYKrPuthEeje047zTP__miM-CgMiCcWDvswT7Dvy_N7SXYHK2kk5BGlbtTpm9m_WjVgQb-wNta7d6f1G_nunwNzB8lnUYuj8nT5f43Xb9IdPNy2asLCLGoUy8Wq7ZuDoFp6_J7h6LyUGGMAll3Tz2x3uU05N0VbDSA70wAgOmewQCZmCuDgRr1ZPMwx8FdzQ-SDYkOQVsMVnGax_EnqQjklx_ZEk9WhCLG0RKipeTXyEuJ-5VRVSfEX0IZRKecJ2h9_f919eeowduSRotFN_S0dVpwcoOUyUHdgsETKinw-DYM_eRRARPMxVS9E8kRpITUc50wyGCofQRbGb3yH2kMyZ&sig=Cg0ArKJSzPjutkIX-A2IEAE&fbs_aeid=%5Bgw_fbsaeid%5D&urlfix=1&adurl=https%3A%2F%2Fwww.bestbuy.ca%2Fen-ca%2Fproduct%2Fsony-1000x-the-collexion-over-ear-noise-cancelling-bluetooth-headphones-platinum%2F19869815%3Fmnp%3D4344122136_26-05-22_dsmdf_pa_headphonesheadsets_sony
+                - 'img "Sponsored Ad. Introducing Sony’s newest headphones: 1000X THE COLLEXION. Shop Now." [ref=f14e4]'
+            - generic [ref=e909]: Sponsored
+          - generic [ref=e911]:
+            - heading "Our hottest offers" [level=2] [ref=e912]
+            - generic [ref=e913]:
+              - link "Save up to $300 on select unlocked phones. Or, get up to a $200 gift card with select carrier activations.* Shop now" [ref=e915] [cursor=pointer]:
+                - /url: /en-ca/collection/save-on-cell-phones-and-plans/263117?icmp=home_offer_wi_unlocked_GC
+                - generic [ref=e916]:
+                  - paragraph [ref=e917]: Save up to $300 on select unlocked phones.
+                  - paragraph [ref=e918]: Or, get up to a $200 gift card with select carrier activations.*
+                  - paragraph [ref=e919]:
+                    - text: Shop now
+                    - img [ref=e920]
+              - link "Save up to 40% on select headphones and portable speakers. Shop now" [ref=e923] [cursor=pointer]:
+                - /url: /en-ca/collection/portable-audio-on-sale/23058?icmp=home_offer_pa_headphones_speakers_onsale
+                - generic [ref=e924]:
+                  - paragraph [ref=e925]: Save up to 40% on select headphones and portable speakers.
+                  - paragraph [ref=e926]:
+                    - text: Shop now
+                    - img [ref=e927]
+              - link "Save up to $350 on select wearable tech. Shop now" [ref=e930] [cursor=pointer]:
+                - /url: /en-ca/collection/wearable-tech-on-sale/59069?icmp=home_offer_wt_onsale_0522
+                - generic [ref=e931]:
+                  - paragraph [ref=e932]: Save up to $350 on select wearable tech.
+                  - paragraph [ref=e933]:
+                    - text: Shop now
+                    - img [ref=e934]
+              - link "Save up to $30% on select air conditioners. Shop now" [ref=e937] [cursor=pointer]:
+                - /url: /en-ca/collection/air-conditioners-on-sale/64097?icmp=home_offer_ac_onsale
+                - generic [ref=e938]:
+                  - paragraph [ref=e939]: Save up to $30% on select air conditioners.
+                  - paragraph [ref=e940]:
+                    - text: Shop now
+                    - img [ref=e941]
+          - generic [ref=e953]:
+            - heading "More ways to shop and save" [level=2] [ref=e954]
+            - generic [ref=e955]:
+              - link "Explore Best Buy Outlet. Save big on clearance, open box, and refurbished products. Shop now" [ref=e957] [cursor=pointer]:
+                - /url: /en-ca/collection/best-buy-outlet/113080?icmp=home_offer_outlet_evergreen
+                - generic [ref=e958]:
+                  - paragraph [ref=e959]: Explore Best Buy Outlet.
+                  - paragraph [ref=e960]: Save big on clearance, open box, and refurbished products.
+                  - paragraph [ref=e961]:
+                    - text: Shop now
+                    - img [ref=e962]
+              - link "Score surprising savings on outdoor essentials and so much more. Go on, check it out. We know you’re curious. Shop now" [ref=e965] [cursor=pointer]:
+                - /url: /en-ca/event/yes-best-buy-sells-that/blt4bd1ccdfacd03847?icmp=home_offer_ybbst
+                - generic [ref=e966]:
+                  - paragraph [ref=e967]: Score surprising savings on outdoor essentials and so much more.
+                  - paragraph [ref=e968]: Go on, check it out. We know you’re curious.
+                  - paragraph [ref=e969]:
+                    - text: Shop now
+                    - img [ref=e970]
+          - generic [ref=e974]:
+            - heading "Products we think you'll love" [level=2] [ref=e975]
+            - generic [ref=e976]: Sponsored
+            - generic [ref=e980]:
+              - list [ref=e982]:
+                - listitem [ref=e983]:
+                  - generic [ref=e987]:
+                    - link [ref=e989] [cursor=pointer]:
+                      - /url: /en-ca/product/motiongrey-ergo2-adjustable-electric-standing-desk-4-memory-settings-47-x-24-light-brown-top-white-frame-ergonomic-desk-for-home-and-office-cup-with-holder-hooks-mousepad/16568025?adSlot=1&pageKey=homepage&source=homepage
+                    - generic [ref=e994]:
+                      - link "MotionGrey Ergo2 - Adjustable Electric Standing Desk 4 Memory Settings - 47\" x 24\" Light Brown Top White Frame - Ergonomic Desk for Home and Office Cup With Holder, Hooks, Mousepad" [ref=e995] [cursor=pointer]:
+                        - /url: /en-ca/product/motiongrey-ergo2-adjustable-electric-standing-desk-4-memory-settings-47-x-24-light-brown-top-white-frame-ergonomic-desk-for-home-and-office-cup-with-holder-hooks-mousepad/16568025?adSlot=1&pageKey=homepage&source=homepage
+                        - heading "MotionGrey Ergo2 - Adjustable Electric Standing Desk 4 Memory Settings - 47\" x 24\" Light Brown Top White Frame - Ergonomic Desk for Home and Office Cup With Holder, Hooks, Mousepad" [level=3] [ref=e996]:
+                          - generic [ref=e997]: MotionGrey Ergo2 - Adjustable Electric Standing Desk 4 Memory Settings - 47" x 24" Light Brown Top White Frame - Ergonomic Desk for Home and Office Cup With Holder, Hooks, Mousepad
+                      - link "4.77 stars out of 5 with 61 reviews" [ref=e998] [cursor=pointer]:
+                        - /url: /en-ca/product/motiongrey-ergo2-adjustable-electric-standing-desk-4-memory-settings-47-x-24-light-brown-top-white-frame-ergonomic-desk-for-home-and-office-cup-with-holder-hooks-mousepad/16568025?adSlot=1&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4.77 stars out of 5 with 61 reviews" [ref=e999]:
+                          - generic [ref=e1000]:
+                            - generic [ref=e1001]:
+                              - generic [ref=e1002]:
+                                - img [ref=e1003]
+                                - img [ref=e1006]
+                              - generic [ref=e1008]:
+                                - img [ref=e1009]
+                                - img [ref=e1012]
+                              - generic [ref=e1014]:
+                                - img [ref=e1015]
+                                - img [ref=e1018]
+                              - generic [ref=e1020]:
+                                - img [ref=e1021]
+                                - img [ref=e1024]
+                              - generic [ref=e1026]:
+                                - img [ref=e1027]
+                                - img [ref=e1030]
+                            - generic [ref=e1033]: (61)
+                      - generic [ref=e1035]: Top Deal
+                      - generic [ref=e1036]:
+                        - generic [ref=e1037]:
+                          - generic [ref=e1038]: $79.99
+                          - generic [ref=e1040]: $79.99
+                        - text: SAVE $236
+                - listitem [ref=e1041]:
+                  - generic [ref=e1045]:
+                    - link [ref=e1047] [cursor=pointer]:
+                      - /url: /en-ca/product/motiongrey-ergo2-adjustable-electric-standing-desk-4-memory-settings-55-x-24-light-brown-top-white-frame-ergonomic-desk-for-home-and-office-with-cup-holder-hook-mousepad/15766135?adSlot=2&pageKey=homepage&source=homepage
+                    - generic [ref=e1052]:
+                      - link "MotionGrey Ergo2 Adjustable Electric Standing Desk 4 Memory Settings 55\" x 24\" Light Brown Top White Frame - Ergonomic Desk for Home and Office - With Cup Holder, Hook & Mousepad" [ref=e1053] [cursor=pointer]:
+                        - /url: /en-ca/product/motiongrey-ergo2-adjustable-electric-standing-desk-4-memory-settings-55-x-24-light-brown-top-white-frame-ergonomic-desk-for-home-and-office-with-cup-holder-hook-mousepad/15766135?adSlot=2&pageKey=homepage&source=homepage
+                        - heading "MotionGrey Ergo2 Adjustable Electric Standing Desk 4 Memory Settings 55\" x 24\" Light Brown Top White Frame - Ergonomic Desk for Home and Office - With Cup Holder, Hook & Mousepad" [level=3] [ref=e1054]:
+                          - generic [ref=e1055]: MotionGrey Ergo2 Adjustable Electric Standing Desk 4 Memory Settings 55" x 24" Light Brown Top White Frame - Ergonomic Desk for Home and Office - With Cup Holder, Hook & Mousepad
+                      - link "4.53 stars out of 5 with 434 reviews" [ref=e1056] [cursor=pointer]:
+                        - /url: /en-ca/product/motiongrey-ergo2-adjustable-electric-standing-desk-4-memory-settings-55-x-24-light-brown-top-white-frame-ergonomic-desk-for-home-and-office-with-cup-holder-hook-mousepad/15766135?adSlot=2&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4.53 stars out of 5 with 434 reviews" [ref=e1057]:
+                          - generic [ref=e1058]:
+                            - generic [ref=e1059]:
+                              - generic [ref=e1060]:
+                                - img [ref=e1061]
+                                - img [ref=e1064]
+                              - generic [ref=e1066]:
+                                - img [ref=e1067]
+                                - img [ref=e1070]
+                              - generic [ref=e1072]:
+                                - img [ref=e1073]
+                                - img [ref=e1076]
+                              - generic [ref=e1078]:
+                                - img [ref=e1079]
+                                - img [ref=e1082]
+                              - generic [ref=e1084]:
+                                - img [ref=e1085]
+                                - img [ref=e1088]
+                            - generic [ref=e1091]: (434)
+                      - generic [ref=e1093]: Top Deal
+                      - generic [ref=e1094]:
+                        - generic [ref=e1095]:
+                          - generic [ref=e1096]: $85.99
+                          - generic [ref=e1098]: $85.99
+                        - text: SAVE $234
+                - listitem [ref=e1099]:
+                  - generic [ref=e1103]:
+                    - link [ref=e1105] [cursor=pointer]:
+                      - /url: /en-ca/product/starlink-mini-kit/18910935?adSlot=3&pageKey=homepage&source=homepage
+                    - generic [ref=e1110]:
+                      - link "Starlink Mini Kit" [ref=e1111] [cursor=pointer]:
+                        - /url: /en-ca/product/starlink-mini-kit/18910935?adSlot=3&pageKey=homepage&source=homepage
+                        - heading "Starlink Mini Kit" [level=3] [ref=e1112]:
+                          - generic [ref=e1113]: Starlink Mini Kit
+                      - link "4.77 stars out of 5 with 1105 reviews" [ref=e1114] [cursor=pointer]:
+                        - /url: /en-ca/product/starlink-mini-kit/18910935?adSlot=3&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4.77 stars out of 5 with 1105 reviews" [ref=e1115]:
+                          - generic [ref=e1116]:
+                            - generic [ref=e1117]:
+                              - generic [ref=e1118]:
+                                - img [ref=e1119]
+                                - img [ref=e1122]
+                              - generic [ref=e1124]:
+                                - img [ref=e1125]
+                                - img [ref=e1128]
+                              - generic [ref=e1130]:
+                                - img [ref=e1131]
+                                - img [ref=e1134]
+                              - generic [ref=e1136]:
+                                - img [ref=e1137]
+                                - img [ref=e1140]
+                              - generic [ref=e1142]:
+                                - img [ref=e1143]
+                                - img [ref=e1146]
+                            - generic [ref=e1149]: (1105)
+                      - generic [ref=e1151]:
+                        - generic [ref=e1152]: $349.99
+                        - generic [ref=e1154]: $349.99
+                - listitem [ref=e1155]:
+                  - generic [ref=e1159]:
+                    - link [ref=e1161] [cursor=pointer]:
+                      - /url: /en-ca/product/2026-gyrocopters-flash-6-0-electric-scooter-for-adults-teens-with-smart-app-speed-30km-h-upto-30km-350w-motor-8-5-burst-proof-tire-ul-2272-approved/19672153?adSlot=4&pageKey=homepage&source=homepage
+                    - generic [ref=e1166]:
+                      - link "2026 Gyrocopters Flash 6.0 Electric Scooter for Adults & Teens with SMART APP, Speed 30km/h, Upto 30km, 350W Motor | 8.5” Burst Proof Tire, UL 2272 Approved" [ref=e1167] [cursor=pointer]:
+                        - /url: /en-ca/product/2026-gyrocopters-flash-6-0-electric-scooter-for-adults-teens-with-smart-app-speed-30km-h-upto-30km-350w-motor-8-5-burst-proof-tire-ul-2272-approved/19672153?adSlot=4&pageKey=homepage&source=homepage
+                        - heading "2026 Gyrocopters Flash 6.0 Electric Scooter for Adults & Teens with SMART APP, Speed 30km/h, Upto 30km, 350W Motor | 8.5” Burst Proof Tire, UL 2272 Approved" [level=3] [ref=e1168]:
+                          - generic [ref=e1169]: 2026 Gyrocopters Flash 6.0 Electric Scooter for Adults & Teens with SMART APP, Speed 30km/h, Upto 30km, 350W Motor | 8.5” Burst Proof Tire, UL 2272 Approved
+                      - link "4.66 stars out of 5 with 955 reviews" [ref=e1170] [cursor=pointer]:
+                        - /url: /en-ca/product/2026-gyrocopters-flash-6-0-electric-scooter-for-adults-teens-with-smart-app-speed-30km-h-upto-30km-350w-motor-8-5-burst-proof-tire-ul-2272-approved/19672153?adSlot=4&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4.66 stars out of 5 with 955 reviews" [ref=e1171]:
+                          - generic [ref=e1172]:
+                            - generic [ref=e1173]:
+                              - generic [ref=e1174]:
+                                - img [ref=e1175]
+                                - img [ref=e1178]
+                              - generic [ref=e1180]:
+                                - img [ref=e1181]
+                                - img [ref=e1184]
+                              - generic [ref=e1186]:
+                                - img [ref=e1187]
+                                - img [ref=e1190]
+                              - generic [ref=e1192]:
+                                - img [ref=e1193]
+                                - img [ref=e1196]
+                              - generic [ref=e1198]:
+                                - img [ref=e1199]
+                                - img [ref=e1202]
+                            - generic [ref=e1205]: (955)
+                      - generic [ref=e1207]: Top Deal
+                      - generic [ref=e1208]:
+                        - generic [ref=e1209]:
+                          - generic [ref=e1210]: $239.97
+                          - generic [ref=e1212]: $239.97
+                        - text: SAVE $360
+                - listitem [ref=e1213]:
+                  - generic [ref=e1217]:
+                    - link [ref=e1219] [cursor=pointer]:
+                      - /url: /en-ca/product/motiongrey-stylish-ergonomic-high-mesh-office-chair-with-adjustable-head-armrest-lumbar-support-only-at-best-buy/13613087?adSlot=5&pageKey=homepage&source=homepage
+                    - generic [ref=e1224]:
+                      - link "MotionGrey Stylish Ergonomic High Mesh Office Chair with Adjustable Head, Armrest & Lumbar Support - Only at Best Buy" [ref=e1225] [cursor=pointer]:
+                        - /url: /en-ca/product/motiongrey-stylish-ergonomic-high-mesh-office-chair-with-adjustable-head-armrest-lumbar-support-only-at-best-buy/13613087?adSlot=5&pageKey=homepage&source=homepage
+                        - heading "MotionGrey Stylish Ergonomic High Mesh Office Chair with Adjustable Head, Armrest & Lumbar Support - Only at Best Buy" [level=3] [ref=e1226]:
+                          - generic [ref=e1227]: MotionGrey Stylish Ergonomic High Mesh Office Chair with Adjustable Head, Armrest & Lumbar Support - Only at Best Buy
+                      - link "3.79 stars out of 5 with 297 reviews" [ref=e1228] [cursor=pointer]:
+                        - /url: /en-ca/product/motiongrey-stylish-ergonomic-high-mesh-office-chair-with-adjustable-head-armrest-lumbar-support-only-at-best-buy/13613087?adSlot=5&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "3.79 stars out of 5 with 297 reviews" [ref=e1229]:
+                          - generic [ref=e1230]:
+                            - generic [ref=e1231]:
+                              - generic [ref=e1232]:
+                                - img [ref=e1233]
+                                - img [ref=e1236]
+                              - generic [ref=e1238]:
+                                - img [ref=e1239]
+                                - img [ref=e1242]
+                              - generic [ref=e1244]:
+                                - img [ref=e1245]
+                                - img [ref=e1248]
+                              - generic [ref=e1250]:
+                                - img [ref=e1251]
+                                - img [ref=e1254]
+                              - img [ref=e1257]
+                            - generic [ref=e1260]: (297)
+                      - generic [ref=e1262]: Top Deal
+                      - generic [ref=e1263]:
+                        - generic [ref=e1264]:
+                          - generic [ref=e1265]: $99.99
+                          - generic [ref=e1267]: $99.99
+                        - text: SAVE $100
+                - listitem [ref=e1268]:
+                  - generic [ref=e1272]:
+                    - link [ref=e1274] [cursor=pointer]:
+                      - /url: /en-ca/product/logitech-logitech-wireless-laser-keyboard-mouse-combo-mk320-920-002836/10153472?adSlot=6&pageKey=homepage&source=homepage
+                    - generic [ref=e1279]:
+                      - link "Logitech MK320 Wireless Keyboard & Mouse Combo" [ref=e1280] [cursor=pointer]:
+                        - /url: /en-ca/product/logitech-logitech-wireless-laser-keyboard-mouse-combo-mk320-920-002836/10153472?adSlot=6&pageKey=homepage&source=homepage
+                        - heading "Logitech MK320 Wireless Keyboard & Mouse Combo" [level=3] [ref=e1281]:
+                          - generic [ref=e1282]: Logitech MK320 Wireless Keyboard & Mouse Combo
+                      - link "4.56 stars out of 5 with 9081 reviews" [ref=e1283] [cursor=pointer]:
+                        - /url: /en-ca/product/logitech-logitech-wireless-laser-keyboard-mouse-combo-mk320-920-002836/10153472?adSlot=6&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4.56 stars out of 5 with 9081 reviews" [ref=e1284]:
+                          - generic [ref=e1285]:
+                            - generic [ref=e1286]:
+                              - generic [ref=e1287]:
+                                - img [ref=e1288]
+                                - img [ref=e1291]
+                              - generic [ref=e1293]:
+                                - img [ref=e1294]
+                                - img [ref=e1297]
+                              - generic [ref=e1299]:
+                                - img [ref=e1300]
+                                - img [ref=e1303]
+                              - generic [ref=e1305]:
+                                - img [ref=e1306]
+                                - img [ref=e1309]
+                              - generic [ref=e1311]:
+                                - img [ref=e1312]
+                                - img [ref=e1315]
+                            - generic [ref=e1318]: (9081)
+                      - generic [ref=e1320]:
+                        - generic [ref=e1321]: $59.99
+                        - generic [ref=e1323]: $59.99
+                - listitem [ref=e1324]:
+                  - generic [ref=e1328]:
+                    - link [ref=e1330] [cursor=pointer]:
+                      - /url: /en-ca/product/de-longhi-magnifica-start-fully-automatic-espresso-machine-black/18390571?adSlot=7&pageKey=homepage&source=homepage
+                    - generic [ref=e1335]:
+                      - link "De'Longhi Magnifica Start Fully Automatic Espresso Machine - Black" [ref=e1336] [cursor=pointer]:
+                        - /url: /en-ca/product/de-longhi-magnifica-start-fully-automatic-espresso-machine-black/18390571?adSlot=7&pageKey=homepage&source=homepage
+                        - heading "De'Longhi Magnifica Start Fully Automatic Espresso Machine - Black" [level=3] [ref=e1337]:
+                          - generic [ref=e1338]: De'Longhi Magnifica Start Fully Automatic Espresso Machine - Black
+                      - link "4.76 stars out of 5 with 349 reviews" [ref=e1339] [cursor=pointer]:
+                        - /url: /en-ca/product/de-longhi-magnifica-start-fully-automatic-espresso-machine-black/18390571?adSlot=7&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4.76 stars out of 5 with 349 reviews" [ref=e1340]:
+                          - generic [ref=e1341]:
+                            - generic [ref=e1342]:
+                              - generic [ref=e1343]:
+                                - img [ref=e1344]
+                                - img [ref=e1347]
+                              - generic [ref=e1349]:
+                                - img [ref=e1350]
+                                - img [ref=e1353]
+                              - generic [ref=e1355]:
+                                - img [ref=e1356]
+                                - img [ref=e1359]
+                              - generic [ref=e1361]:
+                                - img [ref=e1362]
+                                - img [ref=e1365]
+                              - generic [ref=e1367]:
+                                - img [ref=e1368]
+                                - img [ref=e1371]
+                            - generic [ref=e1374]: (349)
+                      - generic [ref=e1376]: Top Deal
+                      - generic [ref=e1377]:
+                        - generic [ref=e1378]:
+                          - generic [ref=e1379]: $649.99
+                          - generic [ref=e1381]: $649.99
+                        - text: SAVE $200
+                - listitem [ref=e1382]:
+                  - generic [ref=e1386]:
+                    - link [ref=e1388] [cursor=pointer]:
+                      - /url: /en-ca/product/asus-rog-strix-16-gaming-laptop-eclipse-grey-intel-core-ultra-9-275hx-32gb-ram-1tb-ssd-rtx-5060-win-11-home/19335010?adSlot=8&pageKey=homepage&source=homepage
+                    - generic [ref=e1393]:
+                      - link "ASUS ROG Strix 16\" Gaming Laptop -Eclipse Grey (Intel Core Ultra 9 275HX/32GB RAM/1TB SSD/RTX 5060/Win 11 Home)" [ref=e1394] [cursor=pointer]:
+                        - /url: /en-ca/product/asus-rog-strix-16-gaming-laptop-eclipse-grey-intel-core-ultra-9-275hx-32gb-ram-1tb-ssd-rtx-5060-win-11-home/19335010?adSlot=8&pageKey=homepage&source=homepage
+                        - heading "ASUS ROG Strix 16\" Gaming Laptop -Eclipse Grey (Intel Core Ultra 9 275HX/32GB RAM/1TB SSD/RTX 5060/Win 11 Home)" [level=3] [ref=e1395]:
+                          - generic [ref=e1396]: ASUS ROG Strix 16" Gaming Laptop -Eclipse Grey (Intel Core Ultra 9 275HX/32GB RAM/1TB SSD/RTX 5060/Win 11 Home)
+                      - link "4.36 stars out of 5 with 14 reviews" [ref=e1397] [cursor=pointer]:
+                        - /url: /en-ca/product/asus-rog-strix-16-gaming-laptop-eclipse-grey-intel-core-ultra-9-275hx-32gb-ram-1tb-ssd-rtx-5060-win-11-home/19335010?adSlot=8&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4.36 stars out of 5 with 14 reviews" [ref=e1398]:
+                          - generic [ref=e1399]:
+                            - generic [ref=e1400]:
+                              - generic [ref=e1401]:
+                                - img [ref=e1402]
+                                - img [ref=e1405]
+                              - generic [ref=e1407]:
+                                - img [ref=e1408]
+                                - img [ref=e1411]
+                              - generic [ref=e1413]:
+                                - img [ref=e1414]
+                                - img [ref=e1417]
+                              - generic [ref=e1419]:
+                                - img [ref=e1420]
+                                - img [ref=e1423]
+                              - generic [ref=e1425]:
+                                - img [ref=e1426]
+                                - img [ref=e1429]
+                            - generic [ref=e1432]: (14)
+                      - generic [ref=e1434]: Top Deal
+                      - generic [ref=e1435]:
+                        - generic [ref=e1436]:
+                          - generic [ref=e1437]: $2299.99
+                          - generic [ref=e1439]: $2,299.99
+                        - text: SAVE $700
+                - listitem [ref=e1440]:
+                  - generic [ref=e1444]:
+                    - link [ref=e1446] [cursor=pointer]:
+                      - /url: /en-ca/product/acer-nitro-v-15-6-gaming-laptop-amd-ryzen-5-7535hs-8gb-ram-512gb-ssd-rtx3050-windows-11/19274603?adSlot=9&pageKey=homepage&source=homepage
+                    - generic [ref=e1451]:
+                      - link "Acer Nitro V 15.6\" Gaming Laptop (AMD Ryzen 5 7535HS/8GB RAM/512GB SSD/RTX3050/Windows 11)" [ref=e1452] [cursor=pointer]:
+                        - /url: /en-ca/product/acer-nitro-v-15-6-gaming-laptop-amd-ryzen-5-7535hs-8gb-ram-512gb-ssd-rtx3050-windows-11/19274603?adSlot=9&pageKey=homepage&source=homepage
+                        - heading "Acer Nitro V 15.6\" Gaming Laptop (AMD Ryzen 5 7535HS/8GB RAM/512GB SSD/RTX3050/Windows 11)" [level=3] [ref=e1453]:
+                          - generic [ref=e1454]: Acer Nitro V 15.6" Gaming Laptop (AMD Ryzen 5 7535HS/8GB RAM/512GB SSD/RTX3050/Windows 11)
+                      - link "4 stars out of 5 with 25 reviews" [ref=e1455] [cursor=pointer]:
+                        - /url: /en-ca/product/acer-nitro-v-15-6-gaming-laptop-amd-ryzen-5-7535hs-8gb-ram-512gb-ssd-rtx3050-windows-11/19274603?adSlot=9&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4 stars out of 5 with 25 reviews" [ref=e1456]:
+                          - generic [ref=e1457]:
+                            - generic [ref=e1458]:
+                              - generic [ref=e1459]:
+                                - img [ref=e1460]
+                                - img [ref=e1463]
+                              - generic [ref=e1465]:
+                                - img [ref=e1466]
+                                - img [ref=e1469]
+                              - generic [ref=e1471]:
+                                - img [ref=e1472]
+                                - img [ref=e1475]
+                              - generic [ref=e1477]:
+                                - img [ref=e1478]
+                                - img [ref=e1481]
+                              - img [ref=e1484]
+                            - generic [ref=e1487]: (25)
+                      - generic [ref=e1489]: Top Deal
+                      - generic [ref=e1490]:
+                        - generic [ref=e1491]:
+                          - generic [ref=e1492]: $899.99
+                          - generic [ref=e1494]: $899.99
+                        - text: SAVE $100
+                        - generic [ref=e1496]:
+                          - generic [ref=e1497]: Plus $1.4 in EHF
+                          - paragraph [ref=e1498]: Plus $1.40 EHF
+                - listitem [ref=e1499]:
+                  - generic [ref=e1503]:
+                    - link [ref=e1505] [cursor=pointer]:
+                      - /url: /en-ca/product/costway-hammock-chair-stand-set-cotton-swing-w-pillow-cup-holder-indoor-outdoor/15482160?adSlot=10&pageKey=homepage&source=homepage
+                    - generic [ref=e1510]:
+                      - link "Costway Hammock Chair Stand Set Cotton Swing w/ Pillow Cup Holder Indoor Outdoor" [ref=e1511] [cursor=pointer]:
+                        - /url: /en-ca/product/costway-hammock-chair-stand-set-cotton-swing-w-pillow-cup-holder-indoor-outdoor/15482160?adSlot=10&pageKey=homepage&source=homepage
+                        - heading "Costway Hammock Chair Stand Set Cotton Swing w/ Pillow Cup Holder Indoor Outdoor" [level=3] [ref=e1512]:
+                          - generic [ref=e1513]: Costway Hammock Chair Stand Set Cotton Swing w/ Pillow Cup Holder Indoor Outdoor
+                      - link "0 stars out of 5 with 0 reviews" [ref=e1514] [cursor=pointer]:
+                        - /url: /en-ca/product/costway-hammock-chair-stand-set-cotton-swing-w-pillow-cup-holder-indoor-outdoor/15482160?adSlot=10&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "0 stars out of 5 with 0 reviews" [ref=e1515]:
+                          - generic [ref=e1516]:
+                            - generic [ref=e1517]:
+                              - img [ref=e1519]
+                              - img [ref=e1522]
+                              - img [ref=e1525]
+                              - img [ref=e1528]
+                              - img [ref=e1531]
+                            - generic [ref=e1534]: (0)
+                      - generic [ref=e1535]:
+                        - generic [ref=e1536]:
+                          - generic [ref=e1537]: $156.99
+                          - generic [ref=e1539]: $156.99
+                        - text: SAVE $143
+                - listitem [ref=e1540]:
+                  - generic [ref=e1544]:
+                    - link [ref=e1546] [cursor=pointer]:
+                      - /url: /en-ca/product/philips-avent-advanced-electric-steam-sterilizer-scf291-00-white/15238572?adSlot=11&pageKey=homepage&source=homepage
+                    - generic [ref=e1551]:
+                      - link "Philips Avent Advanced Electric Steam Sterilizer (SCF291/00) - White" [ref=e1552] [cursor=pointer]:
+                        - /url: /en-ca/product/philips-avent-advanced-electric-steam-sterilizer-scf291-00-white/15238572?adSlot=11&pageKey=homepage&source=homepage
+                        - heading "Philips Avent Advanced Electric Steam Sterilizer (SCF291/00) - White" [level=3] [ref=e1553]:
+                          - generic [ref=e1554]: Philips Avent Advanced Electric Steam Sterilizer (SCF291/00) - White
+                      - link "4.44 stars out of 5 with 177 reviews" [ref=e1555] [cursor=pointer]:
+                        - /url: /en-ca/product/philips-avent-advanced-electric-steam-sterilizer-scf291-00-white/15238572?adSlot=11&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4.44 stars out of 5 with 177 reviews" [ref=e1556]:
+                          - generic [ref=e1557]:
+                            - generic [ref=e1558]:
+                              - generic [ref=e1559]:
+                                - img [ref=e1560]
+                                - img [ref=e1563]
+                              - generic [ref=e1565]:
+                                - img [ref=e1566]
+                                - img [ref=e1569]
+                              - generic [ref=e1571]:
+                                - img [ref=e1572]
+                                - img [ref=e1575]
+                              - generic [ref=e1577]:
+                                - img [ref=e1578]
+                                - img [ref=e1581]
+                              - generic [ref=e1583]:
+                                - img [ref=e1584]
+                                - img [ref=e1587]
+                            - generic [ref=e1590]: (177)
+                      - generic [ref=e1592]:
+                        - generic [ref=e1593]: $104.99
+                        - generic [ref=e1595]: $104.99
+                - listitem [ref=e1596]:
+                  - generic [ref=e1600]:
+                    - link [ref=e1602] [cursor=pointer]:
+                      - /url: /en-ca/product/samsung-30-16-2-cu-ft-bottom-freezer-refrigerator-rb16dg6000slaa-stainless-steel/17741596?adSlot=12&pageKey=homepage&source=homepage
+                    - generic [ref=e1607]:
+                      - link "Samsung 30\" 16.2 Cu. Ft. Bottom Freezer Refrigerator (RB16DG6000SLAA) - Stainless Steel" [ref=e1608] [cursor=pointer]:
+                        - /url: /en-ca/product/samsung-30-16-2-cu-ft-bottom-freezer-refrigerator-rb16dg6000slaa-stainless-steel/17741596?adSlot=12&pageKey=homepage&source=homepage
+                        - heading "Samsung 30\" 16.2 Cu. Ft. Bottom Freezer Refrigerator (RB16DG6000SLAA) - Stainless Steel" [level=3] [ref=e1609]:
+                          - generic [ref=e1610]: Samsung 30" 16.2 Cu. Ft. Bottom Freezer Refrigerator (RB16DG6000SLAA) - Stainless Steel
+                      - link "4.81 stars out of 5 with 26 reviews" [ref=e1611] [cursor=pointer]:
+                        - /url: /en-ca/product/samsung-30-16-2-cu-ft-bottom-freezer-refrigerator-rb16dg6000slaa-stainless-steel/17741596?adSlot=12&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4.81 stars out of 5 with 26 reviews" [ref=e1612]:
+                          - generic [ref=e1613]:
+                            - generic [ref=e1614]:
+                              - generic [ref=e1615]:
+                                - img [ref=e1616]
+                                - img [ref=e1619]
+                              - generic [ref=e1621]:
+                                - img [ref=e1622]
+                                - img [ref=e1625]
+                              - generic [ref=e1627]:
+                                - img [ref=e1628]
+                                - img [ref=e1631]
+                              - generic [ref=e1633]:
+                                - img [ref=e1634]
+                                - img [ref=e1637]
+                              - generic [ref=e1639]:
+                                - img [ref=e1640]
+                                - img [ref=e1643]
+                            - generic [ref=e1646]: (26)
+                      - generic [ref=e1647]:
+                        - generic [ref=e1648]:
+                          - generic [ref=e1649]: $1099.99
+                          - generic [ref=e1651]: $1,099.99
+                        - text: SAVE $499
+                - listitem [ref=e1652]:
+                  - generic [ref=e1656]:
+                    - link [ref=e1658] [cursor=pointer]:
+                      - /url: /en-ca/product/imgadgets-standing-electric-adjustable-desk-55-x-24-large-workspace-with-2-hooks-ergonomic-sit-stand-desk-3-memory-settings-height-adjustable-desk-for-work-and-home/19751730?adSlot=13&pageKey=homepage&source=homepage
+                    - generic [ref=e1663]:
+                      - link "IMGadgets Standing Electric Adjustable Desk | 55'' x 24'' Large Workspace with 2 hooks | Ergonomic Sit-Stand Desk | 3-Memory Settings | Height Adjustable Desk for Work and Home" [ref=e1664] [cursor=pointer]:
+                        - /url: /en-ca/product/imgadgets-standing-electric-adjustable-desk-55-x-24-large-workspace-with-2-hooks-ergonomic-sit-stand-desk-3-memory-settings-height-adjustable-desk-for-work-and-home/19751730?adSlot=13&pageKey=homepage&source=homepage
+                        - heading "IMGadgets Standing Electric Adjustable Desk | 55'' x 24'' Large Workspace with 2 hooks | Ergonomic Sit-Stand Desk | 3-Memory Settings | Height Adjustable Desk for Work and Home" [level=3] [ref=e1665]:
+                          - generic [ref=e1666]: IMGadgets Standing Electric Adjustable Desk | 55'' x 24'' Large Workspace with 2 hooks | Ergonomic Sit-Stand Desk | 3-Memory Settings | Height Adjustable Desk for Work and Home
+                      - link "5 stars out of 5 with 4 reviews" [ref=e1667] [cursor=pointer]:
+                        - /url: /en-ca/product/imgadgets-standing-electric-adjustable-desk-55-x-24-large-workspace-with-2-hooks-ergonomic-sit-stand-desk-3-memory-settings-height-adjustable-desk-for-work-and-home/19751730?adSlot=13&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "5 stars out of 5 with 4 reviews" [ref=e1668]:
+                          - generic [ref=e1669]:
+                            - generic [ref=e1670]:
+                              - generic [ref=e1671]:
+                                - img [ref=e1672]
+                                - img [ref=e1675]
+                              - generic [ref=e1677]:
+                                - img [ref=e1678]
+                                - img [ref=e1681]
+                              - generic [ref=e1683]:
+                                - img [ref=e1684]
+                                - img [ref=e1687]
+                              - generic [ref=e1689]:
+                                - img [ref=e1690]
+                                - img [ref=e1693]
+                              - generic [ref=e1695]:
+                                - img [ref=e1696]
+                                - img [ref=e1699]
+                            - generic [ref=e1702]: (4)
+                      - generic [ref=e1703]:
+                        - generic [ref=e1704]:
+                          - generic [ref=e1705]: $85.94
+                          - generic [ref=e1707]: $85.94
+                        - text: SAVE $314
+                - listitem [ref=e1708]:
+                  - generic [ref=e1712]:
+                    - link [ref=e1714] [cursor=pointer]:
+                      - /url: /en-ca/product/dreame-l40-ultra-gen2-kit-robot-vacuum-with-25kpa-suction-extendable-side-brush-and-mop-all-in-1-self-emptying-cleaning-dock-voice-app-control-3-extra-dust-bags-black/19866093?adSlot=14&pageKey=homepage&source=homepage
+                    - generic [ref=e1719]:
+                      - link "DREAME L40 Ultra Gen2 Kit Robot Vacuum with 25KPa Suction, Extendable Side Brush and Mop, All-in-1 Self-Emptying & Cleaning Dock, Voice & App Control, 3 Extra Dust Bags, Black" [ref=e1720] [cursor=pointer]:
+                        - /url: /en-ca/product/dreame-l40-ultra-gen2-kit-robot-vacuum-with-25kpa-suction-extendable-side-brush-and-mop-all-in-1-self-emptying-cleaning-dock-voice-app-control-3-extra-dust-bags-black/19866093?adSlot=14&pageKey=homepage&source=homepage
+                        - heading "DREAME L40 Ultra Gen2 Kit Robot Vacuum with 25KPa Suction, Extendable Side Brush and Mop, All-in-1 Self-Emptying & Cleaning Dock, Voice & App Control, 3 Extra Dust Bags, Black" [level=3] [ref=e1721]:
+                          - generic [ref=e1722]: DREAME L40 Ultra Gen2 Kit Robot Vacuum with 25KPa Suction, Extendable Side Brush and Mop, All-in-1 Self-Emptying & Cleaning Dock, Voice & App Control, 3 Extra Dust Bags, Black
+                      - link "0 stars out of 5 with 0 reviews" [ref=e1723] [cursor=pointer]:
+                        - /url: /en-ca/product/dreame-l40-ultra-gen2-kit-robot-vacuum-with-25kpa-suction-extendable-side-brush-and-mop-all-in-1-self-emptying-cleaning-dock-voice-app-control-3-extra-dust-bags-black/19866093?adSlot=14&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "0 stars out of 5 with 0 reviews" [ref=e1724]:
+                          - generic [ref=e1725]:
+                            - generic [ref=e1726]:
+                              - img [ref=e1728]
+                              - img [ref=e1731]
+                              - img [ref=e1734]
+                              - img [ref=e1737]
+                              - img [ref=e1740]
+                            - generic [ref=e1743]: (0)
+                      - generic [ref=e1745]:
+                        - generic [ref=e1746]: $799.99
+                        - generic [ref=e1748]: $799.99
+                - listitem [ref=e1749]:
+                  - generic [ref=e1753]:
+                    - link [ref=e1755] [cursor=pointer]:
+                      - /url: /en-ca/product/roborock-saros-10-robot-vacuum-and-mop-with-22-000-pa-suction-reactive-ai-3-0-obstacle-avoidance-ultra-thin-auto-detachable-mop-0-hair-tangling-hot-water-moping-white/19202362?adSlot=15&pageKey=homepage&source=homepage
+                    - generic [ref=e1760]:
+                      - link "Roborock Saros 10 Robot Vacuum and Mop with 22,000 Pa Suction, Reactive AI 3.0 Obstacle Avoidance, Ultra Thin, Auto Detachable Mop, 0% Hair Tangling, Hot Water Moping, White" [ref=e1761] [cursor=pointer]:
+                        - /url: /en-ca/product/roborock-saros-10-robot-vacuum-and-mop-with-22-000-pa-suction-reactive-ai-3-0-obstacle-avoidance-ultra-thin-auto-detachable-mop-0-hair-tangling-hot-water-moping-white/19202362?adSlot=15&pageKey=homepage&source=homepage
+                        - heading "Roborock Saros 10 Robot Vacuum and Mop with 22,000 Pa Suction, Reactive AI 3.0 Obstacle Avoidance, Ultra Thin, Auto Detachable Mop, 0% Hair Tangling, Hot Water Moping, White" [level=3] [ref=e1762]:
+                          - generic [ref=e1763]: Roborock Saros 10 Robot Vacuum and Mop with 22,000 Pa Suction, Reactive AI 3.0 Obstacle Avoidance, Ultra Thin, Auto Detachable Mop, 0% Hair Tangling, Hot Water Moping, White
+                      - link "4.78 stars out of 5 with 143 reviews" [ref=e1764] [cursor=pointer]:
+                        - /url: /en-ca/product/roborock-saros-10-robot-vacuum-and-mop-with-22-000-pa-suction-reactive-ai-3-0-obstacle-avoidance-ultra-thin-auto-detachable-mop-0-hair-tangling-hot-water-moping-white/19202362?adSlot=15&icmp=ratings_reviews&pageKey=homepage&referrer=Ratings+and+Review&source=homepage#reviews
+                        - img "4.78 stars out of 5 with 143 reviews" [ref=e1765]:
+                          - generic [ref=e1766]:
+                            - generic [ref=e1767]:
+                              - generic [ref=e1768]:
+                                - img [ref=e1769]
+                                - img [ref=e1772]
+                              - generic [ref=e1774]:
+                                - img [ref=e1775]
+                                - img [ref=e1778]
+                              - generic [ref=e1780]:
+                                - img [ref=e1781]
+                                - img [ref=e1784]
+                              - generic [ref=e1786]:
+                                - img [ref=e1787]
+                                - img [ref=e1790]
+                              - generic [ref=e1792]:
+                                - img [ref=e1793]
+                                - img [ref=e1796]
+                            - generic [ref=e1799]: (143)
+                      - generic [ref=e1801]: Ends Today
+                      - generic [ref=e1802]:
+                        - generic [ref=e1803]:
+                          - generic [ref=e1804]: $1199.99
+                          - generic [ref=e1806]: $1,199.99
+                        - text: SAVE $1,100
+              - generic [ref=e1807]:
+                - generic [ref=e1809]:
+                  - button [disabled]:
+                    - img
+                - button "Next Slide" [ref=e1812] [cursor=pointer]:
+                  - img [ref=e1813]
+      - contentinfo [ref=e1815]:
+        - heading "Footer" [level=2] [ref=e1816]
+        - list [ref=e1817]:
+          - listitem [ref=e1818]:
+            - link "Quick and Easy Store Pickup" [ref=e1819] [cursor=pointer]:
+              - /url: /en-ca/help/shipping-delivery-and-pick-up/quick-and-easy-store-pickup
+              - img [ref=e1820]
+              - generic [ref=e1826]: Quick and Easy Store Pickup
+          - listitem [ref=e1827]:
+            - link "Free shipping over $35" [ref=e1828] [cursor=pointer]:
+              - /url: /en-ca/help/shipping-delivery-and-pick-up/free-shipping-on-orders-over-thirty-five-dollars
+              - img [ref=e1829]
+              - generic [ref=e1833]: Free shipping over $35
+          - listitem [ref=e1834]:
+            - link "Low Price Guarantee" [ref=e1835] [cursor=pointer]:
+              - /url: /en-ca/help/paying-and-purchasing/low-price-guarantee
+              - img [ref=e1836]
+              - generic [ref=e1839]: Low Price Guarantee
+          - listitem [ref=e1840]:
+            - link "Latest and Greatest Tech" [ref=e1841] [cursor=pointer]:
+              - /url: /en-ca/collection/new-tech-gadgets/444664
+              - img [ref=e1842]
+              - generic [ref=e1853]: Latest and Greatest Tech
+        - generic [ref=e1855]:
+          - navigation "Footer" [ref=e1856]:
+            - generic [ref=e1858]:
+              - heading "Customer Support" [level=3] [ref=e1859]
+              - list [ref=e1863]:
+                - listitem [ref=e1864]:
+                  - link "Contact Us" [ref=e1865] [cursor=pointer]:
+                    - /url: /en-ca/help/your-order/contact-us
+                - listitem [ref=e1866]:
+                  - link "Help Centre" [ref=e1867] [cursor=pointer]:
+                    - /url: /en-ca/help
+                - listitem [ref=e1868]:
+                  - link "Returns & Exchanges" [ref=e1869] [cursor=pointer]:
+                    - /url: /en-ca/help/returns-and-exchanges
+                - listitem [ref=e1870]:
+                  - link "Best Buy Gift Cards" [ref=e1871] [cursor=pointer]:
+                    - /url: /en-ca/about/gift-cards/blta5578c9ddd209cd8
+                - listitem [ref=e1872]:
+                  - link "About Best Buy Marketplace" [ref=e1873] [cursor=pointer]:
+                    - /url: /en-ca/about/what-is-marketplace/blt0abb2e20522802f2
+            - generic [ref=e1875]:
+              - heading "My Best Buy Account" [level=3] [ref=e1876]
+              - list [ref=e1880]:
+                - listitem [ref=e1881]:
+                  - link "Order Status" [ref=e1882] [cursor=pointer]:
+                    - /url: /order/en-ca
+                - listitem [ref=e1883]:
+                  - link "Manage Account" [ref=e1884] [cursor=pointer]:
+                    - /url: /account/en-ca
+                - listitem [ref=e1885]:
+                  - link "Preference Centre" [ref=e1886] [cursor=pointer]:
+                    - /url: /account/en-ca/guest-preference-centre
+                - listitem [ref=e1887]:
+                  - link "Personal Information Request" [ref=e1888] [cursor=pointer]:
+                    - /url: https://www.bestbuy.ca/en-ca/help/policies-and-terms-and-conditions/privacy-policy#personal_information_request
+            - generic [ref=e1890]:
+              - heading "Services" [level=3] [ref=e1891]
+              - list [ref=e1895]:
+                - listitem [ref=e1896]:
+                  - link "Geek Squad" [ref=e1897] [cursor=pointer]:
+                    - /url: /en-ca/services/geek-squad-services/bltb5f906bfb57d7744
+                - listitem [ref=e1898]:
+                  - link "Best Buy Membership" [ref=e1899] [cursor=pointer]:
+                    - /url: /en-ca/services/best-buy-membership/blt3e568aaafd01e95e
+                - listitem [ref=e1900]:
+                  - link "Best Buy Protection" [ref=e1901] [cursor=pointer]:
+                    - /url: /en-ca/services/best-buy-protection/blt97aad36dff8936f1
+                - listitem [ref=e1902]:
+                  - link "Monthly Subscription" [ref=e1903] [cursor=pointer]:
+                    - /url: /en-ca/services/best-buy-monthly-subscriptions/bltf657b4d6fff21f45
+                - listitem [ref=e1904]:
+                  - link "Best Buy Financing" [ref=e1905] [cursor=pointer]:
+                    - /url: /en-ca/about/best-buy-financing/blt12a5f527f63859b7
+                - listitem [ref=e1906]:
+                  - link "Trade-In Program" [ref=e1907] [cursor=pointer]:
+                    - /url: /en-ca/event/trade-in-program/blt339c714a25ebe963
+            - generic [ref=e1909]:
+              - heading "About Us" [level=3] [ref=e1910]
+              - list [ref=e1914]:
+                - listitem [ref=e1915]:
+                  - link "Careers" [ref=e1916] [cursor=pointer]:
+                    - /url: /en-ca/careers/
+                - listitem [ref=e1917]:
+                  - link "Company Information" [ref=e1918] [cursor=pointer]:
+                    - /url: /en-ca/about/about-us/blt6d2c74aaa5bd3e78
+                - listitem [ref=e1919]:
+                  - link "In the Community" [ref=e1920] [cursor=pointer]:
+                    - /url: /en-ca/about/social-impact/blt851c1aab6e830931
+                - listitem [ref=e1921]:
+                  - link "Newsroom" [ref=e1922] [cursor=pointer]:
+                    - /url: /en-ca/about/newsroom/bltbd2ed16e4f7fcb8a
+                - listitem [ref=e1923]:
+                  - link "Our Commitment to the Environment" [ref=e1924] [cursor=pointer]:
+                    - /url: /en-ca/about/commitment-to-environment/blt6cddfa55b0e75186
+                - listitem [ref=e1925]:
+                  - link "Best Buy US" [ref=e1926] [cursor=pointer]:
+                    - /url: https://www.bestbuy.com/?intl=nosplash
+            - generic [ref=e1928]:
+              - heading "Partner With Us" [level=3] [ref=e1929]
+              - list [ref=e1933]:
+                - listitem [ref=e1934]:
+                  - link "Advertise with Best Buy" [ref=e1935] [cursor=pointer]:
+                    - /url: /en-ca/about/best-buy-advertising/blteb783fe55d4099b4
+                - listitem [ref=e1936]:
+                  - link "Become a Best Buy Affiliate" [ref=e1937] [cursor=pointer]:
+                    - /url: /en-ca/about/affiliate-program/blt82df225e80ec75e9
+                - listitem [ref=e1938]:
+                  - link "Sell on Best Buy Marketplace" [ref=e1939] [cursor=pointer]:
+                    - /url: /en-ca/about/selling-on-marketplace/blt38484947eacf725e
+            - generic [ref=e1941]:
+              - heading "Mobile Apps" [level=3] [ref=e1942]
+              - list [ref=e1946]:
+                - listitem [ref=e1947]:
+                  - link "Android App" [ref=e1948] [cursor=pointer]:
+                    - /url: https://play.google.com/store/apps/details?id=com.coppi.bestbuy&hl=en-CA
+                    - img [ref=e1949]
+                    - text: Android App
+                - listitem [ref=e1953]:
+                  - link "iOS App" [ref=e1954] [cursor=pointer]:
+                    - /url: https://itunes.apple.com/ca/app/best-buy-canada/id386960831?l=en-CA
+                    - img [ref=e1955]
+                    - text: iOS App
+          - generic [ref=e1960]:
+            - form "Be the first to know" [ref=e1961]:
+              - heading "Be the first to know" [level=3] [ref=e1963]
+              - paragraph [ref=e1965]: Sign up to stay in the loop about the hottest deals, coolest new products, and exclusive sales events.
+              - button "How does Best Buy use my email address?" [ref=e1968] [cursor=pointer]:
+                - text: How does Best Buy use my email address?
+                - img [ref=e1970]
+              - form [ref=e1973]:
+                - generic [ref=e1974]:
+                  - textbox "Type email address" [ref=e1980]:
+                    - /placeholder: Email Address
+                  - button "Sign Up" [ref=e1981] [cursor=pointer]:
+                    - generic [ref=e1982]: Sign Up
+            - navigation "Social Media" [ref=e1983]:
+              - link "Follow Best Buy Canada on Facebook" [ref=e1984] [cursor=pointer]:
+                - /url: https://www.facebook.com/BestBuyCanada
+                - img "facebook.svg" [ref=e1985]
+              - link "Follow Best Buy Canada on Instagram" [ref=e1986] [cursor=pointer]:
+                - /url: https://www.instagram.com/bestbuycanada
+                - img "instagram.svg" [ref=e1987]
+              - link "Follow Best Buy Canada on Linkedin" [ref=e1988] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/best-buy-canada
+                - img "linkedin.svg" [ref=e1989]
+              - link "Follow Best Buy Canada on Pinterest" [ref=e1990] [cursor=pointer]:
+                - /url: https://www.pinterest.com/bestbuycanada/
+                - img "pinterest.svg" [ref=e1991]
+              - link "Follow Best Buy Canada on X" [ref=e1992] [cursor=pointer]:
+                - /url: https://www.twitter.com/bestbuycanada
+                - img "xlogo.svg" [ref=e1993]
+              - link "Follow Best Buy Canada on Youtube" [ref=e1994] [cursor=pointer]:
+                - /url: https://www.youtube.com/user/CanadaBestBuy
+                - img "youtube.svg" [ref=e1995]
+        - generic [ref=e1997]:
+          - paragraph [ref=e1998]: "© Best Buy Canada Ltd. Suite #102, 425 West 6th Avenue, Vancouver, BC V5Y 1L3"
+          - navigation "Policies" [ref=e1999]:
+            - list [ref=e2000]:
+              - listitem [ref=e2001]:
+                - link "Terms & Conditions" [ref=e2002] [cursor=pointer]:
+                  - /url: /en-ca/help/policies-and-terms-and-conditions/terms-and-conditions
+              - listitem [ref=e2003]:
+                - text: "|"
+                - link "Conditions of Use" [ref=e2004] [cursor=pointer]:
+                  - /url: /en-ca/help/policies-and-terms-and-conditions/conditions-of-use
+              - listitem [ref=e2005]:
+                - text: "|"
+                - link "Online Policies" [ref=e2006] [cursor=pointer]:
+                  - /url: /en-ca/help/policies-and-terms-and-conditions/online-policies
+              - listitem [ref=e2007]:
+                - text: "|"
+                - link "Privacy Policy" [ref=e2008] [cursor=pointer]:
+                  - /url: /en-ca/help/policies-and-terms-and-conditions/privacy-policy
+              - listitem [ref=e2009]:
+                - text: "|"
+                - link "Cookie Policy" [ref=e2010] [cursor=pointer]:
+                  - /url: /en-ca/help/policies-and-terms-and-conditions/cookie-policy
+              - listitem [ref=e2011]:
+                - text: "|"
+                - link "Accessibility Policy" [ref=e2012] [cursor=pointer]:
+                  - /url: /en-ca/help/policies-and-terms-and-conditions/accessibility-policy
+              - listitem [ref=e2013]:
+                - text: "|"
+                - link "Geek Squad Terms & Conditions" [ref=e2014] [cursor=pointer]:
+                  - /url: /en-ca/help/policies-and-terms-and-conditions/geek-squad-terms-and-conditions
+              - listitem [ref=e2015]:
+                - text: "|"
+                - link "Product Recalls" [ref=e2016] [cursor=pointer]:
+                  - /url: https://www.bestbuy.ca/en-ca/help/service-advisories-and-product-recalls/product-recalls
+              - listitem [ref=e2017]:
+                - text: "|"
+                - link "Credits" [ref=e2018] [cursor=pointer]:
+                  - /url: /en-ca/help/policies-and-terms-and-conditions/credits
+  - button "Edit" [ref=e2021] [cursor=pointer]:
+    - generic [ref=e2022]:
+      - img [ref=e2023]
+      - text: Edit
+  - iframe
+```
+
+# Test source
+
+```ts
+  1  | // Reusable search helper: performs search and selects first product
+  2  | /** @param {import('@playwright/test').Page} page */
+  3  | export async function searchAndSelectAirpods(page, term = 'airpods') {
+  4  |   // Accept cookies/popups if present using HomePage logic lightly here
+  5  |   try {
+  6  |     const cookie = page.locator('.onetrust-close-btn-handler');
+  7  |     if (await cookie.count()) await cookie.first().click().catch(() => {});
+  8  |   } catch (e) {}
+  9  | 
+  10 |   const input = page.getByTestId('search-input');
+> 11 |   await input.click();
+     |               ^ Error: locator.click: Target page, context or browser has been closed
+  12 |   await input.fill(term);
+  13 |   await input.press('Enter');
+  14 |   await page.waitForSelector('text=Results for', { timeout: 10000 }).catch(() => {});
+  15 | 
+  16 |   // Click first product tile
+  17 |   const first = page.locator('[data-testid="product-tile"] a').first();
+  18 |   if (await first.count()) {
+  19 |     await first.scrollIntoViewIfNeeded();
+  20 |     await first.click({ timeout: 5000 }).catch(() => {});
+  21 |     return true;
+  22 |   }
+  23 | 
+  24 |   // fallback
+  25 |   const fallback = page.locator('article a').first();
+  26 |   if (await fallback.count()) {
+  27 |     await fallback.click().catch(() => {});
+  28 |     return true;
+  29 |   }
+  30 |   return false;
+  31 | }
+  32 | 
+```

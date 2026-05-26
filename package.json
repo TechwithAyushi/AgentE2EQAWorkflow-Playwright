@@ -1,0 +1,24 @@
+{
+  "name": "playwrightframework",
+  "type": "module",
+  "version": "1.0.0",
+  "main": "framework.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report reports/test-results/html || true",
+    "allure:generate": "allure generate allure-results -o reports/test-results/allure || true",
+    "clean": "node scripts/clean.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "dotenv": "^16.3.1",
+    "@faker-js/faker": "^8.0.2",
+    "allure-playwright": "^2.0.0"
+  }
+}

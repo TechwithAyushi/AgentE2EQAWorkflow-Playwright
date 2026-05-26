@@ -1,0 +1,496 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: launch-and-search.spec.js >> Launch BestBuy and search the tile
+- Location: tests\launch-and-search.spec.js:6:1
+
+# Error details
+
+```
+Error: expect(received).toBeTruthy()
+
+Received: false
+```
+
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic:
+      - link "Skip to main content" [ref=e4] [cursor=pointer]:
+        - /url: "#"
+      - link "Skip to footer" [ref=e5] [cursor=pointer]:
+        - /url: "#"
+    - banner [ref=e6]:
+      - generic [ref=e8]:
+        - generic [ref=e9]:
+          - navigation "Order status, Blog, Best Buy Business, and Français" [ref=e11]:
+            - list [ref=e12]:
+              - listitem [ref=e13]:
+                - link "Order Status" [ref=e14] [cursor=pointer]:
+                  - /url: /order/en-ca
+              - listitem [ref=e15]:
+                - link "Blog" [ref=e16] [cursor=pointer]:
+                  - /url: https://blog.bestbuy.ca
+              - listitem [ref=e17]:
+                - link "Best Buy Business" [ref=e18] [cursor=pointer]:
+                  - /url: /en-ca/about/best-buy-business/bltfad9143fefc09dc6
+              - listitem [ref=e19]:
+                - link "Français" [ref=e20] [cursor=pointer]:
+                  - /url: /fr-ca/chercher
+          - generic [ref=e21]:
+            - link "Best Buy Canada home page" [ref=e22] [cursor=pointer]:
+              - /url: /en-ca
+              - img [ref=e23]
+            - search [ref=e50]:
+              - searchbox "Begin typing to search Best Buy. Navigate downward to explore suggestions." [ref=e51]: airpods
+              - generic:
+                - button "Cancel" [ref=e52] [cursor=pointer]:
+                  - img [ref=e53]
+                - button "Search" [ref=e55] [cursor=pointer]:
+                  - img [ref=e56]
+            - navigation "Stores, Favourites, My Best Buy Account, and Cart" [ref=e58]:
+              - list [ref=e59]:
+                - listitem [ref=e60]:
+                  - link "Stores" [ref=e61] [cursor=pointer]:
+                    - /url: https://stores.bestbuy.ca/en-ca/search
+                    - img [ref=e62]
+                    - generic [ref=e64]: Stores
+                - listitem [ref=e65]:
+                  - link "Favourites" [ref=e67] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e69]
+                    - generic [ref=e71]: Favourites
+                - listitem [ref=e72]:
+                  - link "My Best Buy Account" [ref=e75] [cursor=pointer]:
+                    - /url: "#"
+                    - img [ref=e76]
+                    - generic [ref=e80]: My Best Buy Account
+                - listitem [ref=e81]:
+                  - generic "Cart" [ref=e84] [cursor=pointer]:
+                    - img [ref=e85]
+                    - generic [ref=e87]: Cart
+        - navigation "Main" [ref=e92]:
+          - list [ref=e94]:
+            - listitem [ref=e95]:
+              - button "Shop" [ref=e96] [cursor=pointer]:
+                - generic [ref=e97]: Shop
+                - img [ref=e98]
+            - listitem [ref=e101]:
+              - button "Early Summer Sale" [ref=e102] [cursor=pointer]:
+                - generic [ref=e103]: Early Summer Sale
+                - img [ref=e104]
+            - listitem [ref=e107]:
+              - button "Deals" [ref=e108] [cursor=pointer]:
+                - generic [ref=e109]: Deals
+                - img [ref=e110]
+            - listitem [ref=e113]:
+              - button "Phones & Plans" [ref=e114] [cursor=pointer]:
+                - generic [ref=e115]: Phones & Plans
+                - img [ref=e116]
+            - listitem [ref=e119]:
+              - button "Outlet" [ref=e120] [cursor=pointer]:
+                - generic [ref=e121]: Outlet
+                - img [ref=e122]
+            - listitem [ref=e125]:
+              - button "Services" [ref=e126] [cursor=pointer]:
+                - generic [ref=e127]: Services
+                - img [ref=e128]
+    - main [ref=e134]:
+      - generic [ref=e135]:
+        - generic [ref=e136]:
+          - generic [ref=e137]:
+            - navigation "Breadcrumbs" [ref=e138]:
+              - list [ref=e139]:
+                - listitem [ref=e140]:
+                  - link "Home" [ref=e141] [cursor=pointer]:
+                    - /url: /en-ca
+                  - img [ref=e142]
+                - listitem [ref=e144]:
+                  - generic: Search for "airpods"
+            - 'heading "Results for: airpods" [level=1] [ref=e146]'
+            - link "Skip to results" [ref=e147] [cursor=pointer]:
+              - /url: "#"
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - region "Sort" [ref=e150]:
+                - heading "1,689 results" [level=2] [ref=e151]
+                - generic [ref=e152]:
+                  - generic [ref=e153]:
+                    - generic [ref=e157] [cursor=pointer]:
+                      - switch "In Stock" [ref=e158]
+                      - generic [ref=e160]: In Stock
+                    - generic [ref=e164] [cursor=pointer]:
+                      - switch "Best Buy Only" [ref=e165]
+                      - generic [ref=e167]: Best Buy Only
+                  - generic [ref=e169]:
+                    - text: Sort
+                    - generic [ref=e174]:
+                      - combobox "Sort" [ref=e175]:
+                        - option "Best Match" [selected]
+                        - option "Price Low-High"
+                        - option "Price High-Low"
+                        - option "Highest Rated"
+                      - img
+              - region "Applied filters"
+              - button "Show more products" [ref=e267] [cursor=pointer]:
+                - generic [ref=e268]: Show more
+            - generic [ref=e270]:
+              - generic [ref=e271]:
+                - button "Categories" [expanded] [ref=e272] [cursor=pointer]:
+                  - heading "Categories" [level=3] [ref=e274]
+                  - img [ref=e276]
+                - button "Close" [ref=e285] [cursor=pointer]:
+                  - generic [ref=e286]: Close
+              - generic [ref=e287]:
+                - button "Shipping and Pickup" [expanded] [ref=e288] [cursor=pointer]:
+                  - heading "Shipping and Pickup" [level=3] [ref=e290]
+                  - img [ref=e292]
+                - button "Close" [ref=e301] [cursor=pointer]:
+                  - generic [ref=e302]: Close
+              - generic [ref=e303]:
+                - button "Price" [ref=e304] [cursor=pointer]:
+                  - heading "Price" [level=3] [ref=e306]
+                  - img [ref=e308]
+                - button [ref=e310] [cursor=pointer]:
+                  - generic [ref=e311]: Close
+              - generic [ref=e312]:
+                - button "Current Offers" [expanded] [ref=e313] [cursor=pointer]:
+                  - heading "Current Offers" [level=3] [ref=e315]
+                  - img [ref=e317]
+                - button "Close" [ref=e326] [cursor=pointer]:
+                  - generic [ref=e327]: Close
+              - generic [ref=e328]:
+                - button "Product Condition More info about Product Condition" [ref=e329] [cursor=pointer]:
+                  - generic [ref=e330]:
+                    - heading "Product Condition" [level=3] [ref=e331]
+                    - button "More info about Product Condition" [ref=e333]:
+                      - img [ref=e335]
+                  - img [ref=e338]
+                - button [ref=e340] [cursor=pointer]:
+                  - generic [ref=e341]: Close
+              - generic [ref=e342]:
+                - button "Discount" [ref=e343] [cursor=pointer]:
+                  - heading "Discount" [level=3] [ref=e345]
+                  - img [ref=e347]
+                - button [ref=e349] [cursor=pointer]:
+                  - generic [ref=e350]: Close
+              - generic [ref=e351]:
+                - button "Brands" [ref=e352] [cursor=pointer]:
+                  - heading "Brands" [level=3] [ref=e354]
+                  - img [ref=e356]
+                - button [ref=e358] [cursor=pointer]:
+                  - generic [ref=e359]: Close
+              - generic [ref=e360]:
+                - button "Noise Cancelling" [ref=e361] [cursor=pointer]:
+                  - heading "Noise Cancelling" [level=3] [ref=e363]
+                  - img [ref=e365]
+                - button [ref=e367] [cursor=pointer]:
+                  - generic [ref=e368]: Close
+              - generic [ref=e369]:
+                - button "Features" [ref=e370] [cursor=pointer]:
+                  - heading "Features" [level=3] [ref=e372]
+                  - img [ref=e374]
+                - button [ref=e376] [cursor=pointer]:
+                  - generic [ref=e377]: Close
+              - generic [ref=e378]:
+                - button "Status" [ref=e379] [cursor=pointer]:
+                  - heading "Status" [level=3] [ref=e381]
+                  - img [ref=e383]
+                - button [ref=e385] [cursor=pointer]:
+                  - generic [ref=e386]: Close
+              - generic [ref=e387]:
+                - button "Assistant Support" [ref=e388] [cursor=pointer]:
+                  - heading "Assistant Support" [level=3] [ref=e390]
+                  - img [ref=e392]
+                - button [ref=e394] [cursor=pointer]:
+                  - generic [ref=e395]: Close
+              - generic [ref=e396]:
+                - button "Designed for Kids" [ref=e397] [cursor=pointer]:
+                  - heading "Designed for Kids" [level=3] [ref=e399]
+                  - img [ref=e401]
+                - button [ref=e403] [cursor=pointer]:
+                  - generic [ref=e404]: Close
+              - generic [ref=e405]:
+                - button "Shop by Use" [ref=e406] [cursor=pointer]:
+                  - heading "Shop by Use" [level=3] [ref=e408]
+                  - img [ref=e410]
+                - button [ref=e412] [cursor=pointer]:
+                  - generic [ref=e413]: Close
+              - generic [ref=e414]:
+                - button "Voice Assistant Built-in" [ref=e415] [cursor=pointer]:
+                  - heading "Voice Assistant Built-in" [level=3] [ref=e417]
+                  - img [ref=e419]
+                - button [ref=e421] [cursor=pointer]:
+                  - generic [ref=e422]: Close
+              - generic [ref=e423]:
+                - button "Colour" [ref=e424] [cursor=pointer]:
+                  - heading "Colour" [level=3] [ref=e426]
+                  - img [ref=e428]
+                - button [ref=e430] [cursor=pointer]:
+                  - generic [ref=e431]: Close
+              - generic [ref=e432]:
+                - button "Water/Sweat Resistance" [ref=e433] [cursor=pointer]:
+                  - heading "Water/Sweat Resistance" [level=3] [ref=e435]
+                  - img [ref=e437]
+                - button [ref=e439] [cursor=pointer]:
+                  - generic [ref=e440]: Close
+              - generic [ref=e441]:
+                - button "Headphone Fit" [ref=e442] [cursor=pointer]:
+                  - heading "Headphone Fit" [level=3] [ref=e444]
+                  - img [ref=e446]
+                - button [ref=e448] [cursor=pointer]:
+                  - generic [ref=e449]: Close
+              - generic [ref=e450]:
+                - button "Comfort Level" [ref=e451] [cursor=pointer]:
+                  - heading "Comfort Level" [level=3] [ref=e453]
+                  - img [ref=e455]
+                - button [ref=e457] [cursor=pointer]:
+                  - generic [ref=e458]: Close
+              - generic [ref=e459]:
+                - button "Shop With" [ref=e460] [cursor=pointer]:
+                  - heading "Shop With" [level=3] [ref=e462]
+                  - img [ref=e464]
+                - button [ref=e466] [cursor=pointer]:
+                  - generic [ref=e467]: Close
+              - generic [ref=e468]:
+                - button "Sellers" [ref=e469] [cursor=pointer]:
+                  - heading "Sellers" [level=3] [ref=e471]
+                  - img [ref=e473]
+                - button [ref=e475] [cursor=pointer]:
+                  - generic [ref=e476]: Close
+              - generic [ref=e477]:
+                - button "Customer Rating" [ref=e478] [cursor=pointer]:
+                  - heading "Customer Rating" [level=3] [ref=e480]
+                  - img [ref=e482]
+                - button [ref=e484] [cursor=pointer]:
+                  - generic [ref=e485]: Close
+        - separator [ref=e487]
+    - contentinfo [ref=e488]:
+      - heading "Footer" [level=2] [ref=e489]
+      - list [ref=e490]:
+        - listitem [ref=e491]:
+          - link "Quick and Easy Store Pickup" [ref=e492] [cursor=pointer]:
+            - /url: /en-ca/help/shipping-delivery-and-pick-up/quick-and-easy-store-pickup
+            - img [ref=e493]
+            - generic [ref=e499]: Quick and Easy Store Pickup
+        - listitem [ref=e500]:
+          - link "Free shipping over $35" [ref=e501] [cursor=pointer]:
+            - /url: /en-ca/help/shipping-delivery-and-pick-up/free-shipping-on-orders-over-thirty-five-dollars
+            - img [ref=e502]
+            - generic [ref=e506]: Free shipping over $35
+        - listitem [ref=e507]:
+          - link "Low Price Guarantee" [ref=e508] [cursor=pointer]:
+            - /url: /en-ca/help/paying-and-purchasing/low-price-guarantee
+            - img [ref=e509]
+            - generic [ref=e512]: Low Price Guarantee
+        - listitem [ref=e513]:
+          - link "Latest and Greatest Tech" [ref=e514] [cursor=pointer]:
+            - /url: /en-ca/collection/new-tech-gadgets/444664
+            - img [ref=e515]
+            - generic [ref=e526]: Latest and Greatest Tech
+      - generic [ref=e528]:
+        - navigation "Footer" [ref=e529]:
+          - generic [ref=e531]:
+            - heading "Customer Support" [level=3] [ref=e532]
+            - list [ref=e536]:
+              - listitem [ref=e537]:
+                - link "Contact Us" [ref=e538] [cursor=pointer]:
+                  - /url: /en-ca/help/your-order/contact-us
+              - listitem [ref=e539]:
+                - link "Help Centre" [ref=e540] [cursor=pointer]:
+                  - /url: /en-ca/help
+              - listitem [ref=e541]:
+                - link "Returns & Exchanges" [ref=e542] [cursor=pointer]:
+                  - /url: /en-ca/help/returns-and-exchanges
+              - listitem [ref=e543]:
+                - link "Best Buy Gift Cards" [ref=e544] [cursor=pointer]:
+                  - /url: /en-ca/about/gift-cards/blta5578c9ddd209cd8
+              - listitem [ref=e545]:
+                - link "About Best Buy Marketplace" [ref=e546] [cursor=pointer]:
+                  - /url: /en-ca/about/what-is-marketplace/blt0abb2e20522802f2
+          - generic [ref=e548]:
+            - heading "My Best Buy Account" [level=3] [ref=e549]
+            - list [ref=e553]:
+              - listitem [ref=e554]:
+                - link "Order Status" [ref=e555] [cursor=pointer]:
+                  - /url: /order/en-ca
+              - listitem [ref=e556]:
+                - link "Manage Account" [ref=e557] [cursor=pointer]:
+                  - /url: /account/en-ca
+              - listitem [ref=e558]:
+                - link "Preference Centre" [ref=e559] [cursor=pointer]:
+                  - /url: /account/en-ca/guest-preference-centre
+              - listitem [ref=e560]:
+                - link "Personal Information Request" [ref=e561] [cursor=pointer]:
+                  - /url: https://www.bestbuy.ca/en-ca/help/policies-and-terms-and-conditions/privacy-policy#personal_information_request
+          - generic [ref=e563]:
+            - heading "Services" [level=3] [ref=e564]
+            - list [ref=e568]:
+              - listitem [ref=e569]:
+                - link "Geek Squad" [ref=e570] [cursor=pointer]:
+                  - /url: /en-ca/services/geek-squad-services/bltb5f906bfb57d7744
+              - listitem [ref=e571]:
+                - link "Best Buy Membership" [ref=e572] [cursor=pointer]:
+                  - /url: /en-ca/services/best-buy-membership/blt3e568aaafd01e95e
+              - listitem [ref=e573]:
+                - link "Best Buy Protection" [ref=e574] [cursor=pointer]:
+                  - /url: /en-ca/services/best-buy-protection/blt97aad36dff8936f1
+              - listitem [ref=e575]:
+                - link "Monthly Subscription" [ref=e576] [cursor=pointer]:
+                  - /url: /en-ca/services/best-buy-monthly-subscriptions/bltf657b4d6fff21f45
+              - listitem [ref=e577]:
+                - link "Best Buy Financing" [ref=e578] [cursor=pointer]:
+                  - /url: /en-ca/about/best-buy-financing/blt12a5f527f63859b7
+              - listitem [ref=e579]:
+                - link "Trade-In Program" [ref=e580] [cursor=pointer]:
+                  - /url: /en-ca/event/trade-in-program/blt339c714a25ebe963
+          - generic [ref=e582]:
+            - heading "About Us" [level=3] [ref=e583]
+            - list [ref=e587]:
+              - listitem [ref=e588]:
+                - link "Careers" [ref=e589] [cursor=pointer]:
+                  - /url: /en-ca/careers/
+              - listitem [ref=e590]:
+                - link "Company Information" [ref=e591] [cursor=pointer]:
+                  - /url: /en-ca/about/about-us/blt6d2c74aaa5bd3e78
+              - listitem [ref=e592]:
+                - link "In the Community" [ref=e593] [cursor=pointer]:
+                  - /url: /en-ca/about/social-impact/blt851c1aab6e830931
+              - listitem [ref=e594]:
+                - link "Newsroom" [ref=e595] [cursor=pointer]:
+                  - /url: /en-ca/about/newsroom/bltbd2ed16e4f7fcb8a
+              - listitem [ref=e596]:
+                - link "Our Commitment to the Environment" [ref=e597] [cursor=pointer]:
+                  - /url: /en-ca/about/commitment-to-environment/blt6cddfa55b0e75186
+              - listitem [ref=e598]:
+                - link "Best Buy US" [ref=e599] [cursor=pointer]:
+                  - /url: https://www.bestbuy.com/?intl=nosplash
+          - generic [ref=e601]:
+            - heading "Partner With Us" [level=3] [ref=e602]
+            - list [ref=e606]:
+              - listitem [ref=e607]:
+                - link "Advertise with Best Buy" [ref=e608] [cursor=pointer]:
+                  - /url: /en-ca/about/best-buy-advertising/blteb783fe55d4099b4
+              - listitem [ref=e609]:
+                - link "Become a Best Buy Affiliate" [ref=e610] [cursor=pointer]:
+                  - /url: /en-ca/about/affiliate-program/blt82df225e80ec75e9
+              - listitem [ref=e611]:
+                - link "Sell on Best Buy Marketplace" [ref=e612] [cursor=pointer]:
+                  - /url: /en-ca/about/selling-on-marketplace/blt38484947eacf725e
+          - generic [ref=e614]:
+            - heading "Mobile Apps" [level=3] [ref=e615]
+            - list [ref=e619]:
+              - listitem [ref=e620]:
+                - link "Android App" [ref=e621] [cursor=pointer]:
+                  - /url: https://play.google.com/store/apps/details?id=com.coppi.bestbuy&hl=en-CA
+                  - img [ref=e622]
+                  - text: Android App
+              - listitem [ref=e626]:
+                - link "iOS App" [ref=e627] [cursor=pointer]:
+                  - /url: https://itunes.apple.com/ca/app/best-buy-canada/id386960831?l=en-CA
+                  - img [ref=e628]
+                  - text: iOS App
+        - generic [ref=e633]:
+          - form "Be the first to know" [ref=e634]:
+            - heading "Be the first to know" [level=3] [ref=e636]
+            - paragraph [ref=e638]: Sign up to stay in the loop about the hottest deals, coolest new products, and exclusive sales events.
+            - button "How does Best Buy use my email address?" [ref=e641] [cursor=pointer]:
+              - text: How does Best Buy use my email address?
+              - img [ref=e643]
+            - form [ref=e646]:
+              - generic [ref=e647]:
+                - textbox "Type email address" [ref=e653]:
+                  - /placeholder: Email Address
+                - button "Sign Up" [ref=e654] [cursor=pointer]:
+                  - generic [ref=e655]: Sign Up
+          - navigation "Social Media" [ref=e656]:
+            - link "Follow Best Buy Canada on Facebook" [ref=e657] [cursor=pointer]:
+              - /url: https://www.facebook.com/BestBuyCanada
+              - img "facebook.svg" [ref=e658]
+            - link "Follow Best Buy Canada on Instagram" [ref=e659] [cursor=pointer]:
+              - /url: https://www.instagram.com/bestbuycanada
+              - img "instagram.svg" [ref=e660]
+            - link "Follow Best Buy Canada on Linkedin" [ref=e661] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/best-buy-canada
+              - img "linkedin.svg" [ref=e662]
+            - link "Follow Best Buy Canada on Pinterest" [ref=e663] [cursor=pointer]:
+              - /url: https://www.pinterest.com/bestbuycanada/
+              - img "pinterest.svg" [ref=e664]
+            - link "Follow Best Buy Canada on X" [ref=e665] [cursor=pointer]:
+              - /url: https://www.twitter.com/bestbuycanada
+              - img "xlogo.svg" [ref=e666]
+            - link "Follow Best Buy Canada on Youtube" [ref=e667] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/CanadaBestBuy
+              - img "youtube.svg" [ref=e668]
+      - generic [ref=e670]:
+        - paragraph [ref=e671]: "© Best Buy Canada Ltd. Suite #102, 425 West 6th Avenue, Vancouver, BC V5Y 1L3"
+        - navigation "Policies" [ref=e672]:
+          - list [ref=e673]:
+            - listitem [ref=e674]:
+              - link "Terms & Conditions" [ref=e675] [cursor=pointer]:
+                - /url: /en-ca/help/policies-and-terms-and-conditions/terms-and-conditions
+            - listitem [ref=e676]:
+              - text: "|"
+              - link "Conditions of Use" [ref=e677] [cursor=pointer]:
+                - /url: /en-ca/help/policies-and-terms-and-conditions/conditions-of-use
+            - listitem [ref=e678]:
+              - text: "|"
+              - link "Online Policies" [ref=e679] [cursor=pointer]:
+                - /url: /en-ca/help/policies-and-terms-and-conditions/online-policies
+            - listitem [ref=e680]:
+              - text: "|"
+              - link "Privacy Policy" [ref=e681] [cursor=pointer]:
+                - /url: /en-ca/help/policies-and-terms-and-conditions/privacy-policy
+            - listitem [ref=e682]:
+              - text: "|"
+              - link "Cookie Policy" [ref=e683] [cursor=pointer]:
+                - /url: /en-ca/help/policies-and-terms-and-conditions/cookie-policy
+            - listitem [ref=e684]:
+              - text: "|"
+              - link "Accessibility Policy" [ref=e685] [cursor=pointer]:
+                - /url: /en-ca/help/policies-and-terms-and-conditions/accessibility-policy
+            - listitem [ref=e686]:
+              - text: "|"
+              - link "Geek Squad Terms & Conditions" [ref=e687] [cursor=pointer]:
+                - /url: /en-ca/help/policies-and-terms-and-conditions/geek-squad-terms-and-conditions
+            - listitem [ref=e688]:
+              - text: "|"
+              - link "Product Recalls" [ref=e689] [cursor=pointer]:
+                - /url: https://www.bestbuy.ca/en-ca/help/service-advisories-and-product-recalls/product-recalls
+            - listitem [ref=e690]:
+              - text: "|"
+              - link "Credits" [ref=e691] [cursor=pointer]:
+                - /url: /en-ca/help/policies-and-terms-and-conditions/credits
+  - button "Edit" [ref=e694] [cursor=pointer]:
+    - generic [ref=e695]:
+      - img [ref=e696]
+      - text: Edit
+  - iframe
+```
+
+# Test source
+
+```ts
+  1  | // @ts-check
+  2  | import { test, expect } from '@playwright/test';
+  3  | import HomePage from '../pages/homePage.js';
+  4  | import { searchAndSelectAirpods } from './search.js';
+  5  | 
+  6  | test('Launch BestBuy and search the tile', async ({ page }) => {
+  7  |   const home = new HomePage(page);
+  8  |   await home.goto();
+  9  |   await home.acceptCookiesIfPresent();
+  10 |   const ok = await searchAndSelectAirpods(page, 'airpods');
+> 11 |   await expect(ok).toBeTruthy();
+     |                    ^ Error: expect(received).toBeTruthy()
+  12 |   await expect(page).toHaveTitle(/Best Buy|AirPods/);
+  13 | });
+  14 | 
+```

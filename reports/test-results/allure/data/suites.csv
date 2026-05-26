@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","15535","Launch BestBuy and search the tile","chromium","2026-05-25","failed","2026-05-25","","launch-and-search.spec.js","",""
+"","31330","Launch BestBuy and search the tile","webkit","2026-05-25","broken","2026-05-25","","launch-and-search.spec.js","",""
+"","20377","Launch BestBuy and search the tile","firefox","2026-05-25","failed","2026-05-25","","launch-and-search.spec.js","",""
